@@ -18,13 +18,13 @@ Search the headings of `docs/content-authoring.md`, then read complete relevant 
 
 ## Skills and subagents
 
-Project sources are `.agents/skills/` and `.agents/agents/`; `.claude/skills` and `.claude/agents` link to those directories. Edit the source, not a second copy. The `.github/skills/code-review` integration is a short loader for `docs/agents/pr-review.md`, not another policy copy. Relative links to repository docs use `../../../docs/` in skills and `../../docs/` in subagents. Quote a YAML description containing a colon followed by a space.
+Project sources are `.agents/skills/` and `.agents/agents/`. Edit the source, not a second copy. The `.github/skills/code-review` integration is a short loader for `docs/agents/pr-review.md`, not another policy copy. Relative links to repository docs use `../../../docs/` in skills and `../../docs/` in subagents. Quote a YAML description containing a colon followed by a space.
 
 The generic engineering pack is installed globally under `~/.agents/skills`, with client-specific links. A fresh clone without that install does not have the pack. Required editorial skills must remain available; if unavailable, report the gap and apply their documented checks manually rather than silently omitting them.
 
 ### Web-fetch model routing
 
-Claude Code's `web-fetch` helper is built in on this installation. It is not the separate model call performed inside the WebFetch tool. This project's `.agents/agents/web-fetch.md`, exposed through `.claude/agents`, overrides that agent name with `model: haiku`; it leaves the main conversation and `content-reviewer` models alone. A parent can override the model on an individual Agent call, so do not pass a more expensive model for a simple fetch.
+Claude Code's `web-fetch` helper is built in on this installation. It is not the separate model call performed inside the WebFetch tool. This project's `.agents/agents/web-fetch.md`, which Claude Code exposed through a `.claude/agents` link until that link was removed on 2026-11-28, overrides that agent name with `model: haiku`; it leaves the main conversation and `content-reviewer` models alone. A parent can override the model on an individual Agent call, so do not pass a more expensive model for a simple fetch.
 
 Other supported controls, if needed: `model` in a custom agent's frontmatter or forked skill; per-invocation Agent `model`; `CLAUDE_CODE_SUBAGENT_MODEL` as a general fallback. `CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1` forces all agents and would also downgrade reviewers, so it is not the chosen fix. `ANTHROPIC_DEFAULT_HAIKU_MODEL` controls the Haiku alias/small-fast model, not a general promise to change every built-in helper. Verify the actual child model in its session log before claiming savings. The reported usage share is attribution, not an estimate of savings.
 
@@ -42,7 +42,7 @@ The repository check uses the Markdown parser already installed through Nuxt MDC
 
 ## Native protection instead of repository hooks
 
-Repository `.claude/settings.json` has no hooks. Its native `permissions.deny` rules block reading/editing `.env` and `.env.*`, and editing `yarn.lock`, including nested paths. `Edit(...)` is the permission namespace for Write and NotebookEdit too; `Write(path)` is not an effective file-path rule. Yarn-generated lockfile updates remain possible through explicitly approved package operations.
+The repository `.claude/settings.json` was removed on 2026-11-28 (see `docs/DECISIONS.md`). The native `permissions.deny` rules that blocked reading and editing `.env` and `.env.*`, and editing `yarn.lock`, left with it. No replacement protection is configured, so agents must follow the `.env` and lockfile rules in `AGENTS.md` by instruction only.
 
 These are Claude file-tool protections, not an OS sandbox and not cross-tool enforcement. Recognized shell file commands/redirections can be checked, but arbitrary Python/Node subprocesses are not a security boundary. Do not use subprocesses to evade a denied file. Hermes and Codex must follow the same written safeguards; do not claim they inherit Claude's settings.
 

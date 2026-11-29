@@ -77,6 +77,6 @@ The helper returns the absolute URL and registers its local path with `prerender
 
 ## Agent protections and explicit checks
 
-Repository Claude hooks have been removed. Native file permission rules in `.claude/settings.json` replace the broken env/lockfile security hook; lint-on-save and reminder hooks are not replaced. Lint, static build, social-image checks and the content review gate are explicit completion requirements, not automatic behavior.
+Repository Claude hooks have been removed, and so has `.claude/settings.json` with its native `.env` and lockfile deny rules (2026-11-28, see `docs/DECISIONS.md`). Lint-on-save and reminder hooks are not replaced. Lint, static build, social-image checks and the content review gate are explicit completion requirements, not automatic behavior.
 
 See [Agent configuration](agents/agent-configuration.md#native-protection-instead-of-repository-hooks) for the precise protection scope, shell limitations, model routing and skill visibility. Other clients must follow the same written safeguards; Claude settings are not cross-tool enforcement.
