@@ -54,7 +54,6 @@ docs:
       - any-glob-to-any-file:
           - docs/**
           - .agents/**
-          - .claude/**
           - AGENTS.md
           - GLOSSARY.md
           - README.md
