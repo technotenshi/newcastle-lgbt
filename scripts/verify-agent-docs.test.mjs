@@ -12,7 +12,7 @@ const scratch = process.env.RUNNER_TEMP || process.env.TMPDIR || tmpdir();
 
 function verify(markdown) {
   const fixture = mkdtempSync(join(scratch, "agent-docs-test-"));
-  for (const path of ["scripts", "docs", ".agents", ".github/skills", ".claude"]) {
+  for (const path of ["scripts", "docs", ".agents", ".github/skills"]) {
     mkdirSync(join(fixture, path), { recursive: true });
   }
   writeFileSync(join(fixture, "scripts/verify-agent-docs.mjs"), source);
@@ -21,7 +21,6 @@ function verify(markdown) {
   writeFileSync(join(fixture, "README.md"), "# Readme\n");
   writeFileSync(join(fixture, "GLOSSARY.md"), "# Glossary\n");
   writeFileSync(join(fixture, "docs/fixture.md"), markdown);
-  writeFileSync(join(fixture, ".claude/settings.json"), readFileSync(join(root, ".claude/settings.json")));
   return spawnSync(process.execPath, [join(fixture, "scripts/verify-agent-docs.mjs")], { encoding: "utf8" });
 }
 

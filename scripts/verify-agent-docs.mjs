@@ -83,12 +83,6 @@ for (const document of documents) {
   }
 }
 
-const settings = JSON.parse(readFileSync(join(root, ".claude/settings.json"), "utf8"));
-check(!settings.hooks, "Repository Claude hooks were retired; use native permissions and explicit checks");
-for (const rule of ["Read(/**/.env)", "Read(/**/.env.*)", "Edit(/**/.env)", "Edit(/**/.env.*)", "Edit(/**/yarn.lock)"]) {
-  check(settings.permissions?.deny?.includes(rule), `Missing native protection: ${rule}`);
-}
-
 for (const error of errors) console.error(`FAIL: ${error}`);
 assert.equal(errors.length, 0, `${errors.length} agent-documentation check(s) failed`);
-console.log(`OK: ${documents.length} Markdown documents checked; AGENTS.md ${agents.length} characters; native file protections present.`);
+console.log(`OK: ${documents.length} Markdown documents checked; AGENTS.md ${agents.length} characters.`);

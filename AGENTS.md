@@ -1,6 +1,6 @@
 # Agent Guidelines
 
-Nuxt 4 / Vue 3 static site for the Newcastle, Washington LGBTQ+ community. Yarn 4 and Nuxt Content; no application backend. `AGENTS.md` is the canonical cross-tool entry point. Keep canonical project skills and subagents in `.agents/`; `.github/skills/code-review` is a loader-only integration pointing to `docs/agents/pr-review.md`; `.claude/skills` and `.claude/agents` are directory symlinks to those sources. Do not create `CLAUDE.md`.
+Nuxt 4 / Vue 3 static site for the Newcastle, Washington LGBTQ+ community. Yarn 4 and Nuxt Content; no application backend. `AGENTS.md` is the canonical cross-tool entry point. Keep canonical project skills and subagents in `.agents/`; `.github/skills/code-review` is a loader-only integration pointing to `docs/agents/pr-review.md`. Do not create `CLAUDE.md`.
 
 ## Start here
 
