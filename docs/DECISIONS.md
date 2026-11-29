@@ -1085,3 +1085,12 @@ version to move to. The glob deprecation row is removed: `yarn.lock` now resolve
 2.13.6), which no longer depends on glob, and the audit reports no glob deprecation. The audit still warns about a
 moderate glob advisory (GHSA-3g3m-2fjr-6pw4, glob 13.0.7 through cacache), about minimatch 10.2.6, and about four
 node-forge 1.4.2 advisories that PR #540 resolves by moving to 1.4.4. Warnings need no register row.
+
+## 2026-11-28 Remove Claude Code project files and GitHub workflows
+
+Angie removed Claude Code from this machine. The repo's `.claude/` folder, the two Claude Code workflows
+(`.github/workflows/claude.yml` and `claude-code-review.yml`), the `.claude/settings.json` check in
+`scripts/verify-agent-docs.mjs`, and the `.claude/**` labeler glob are gone. `claude-review` was not a required check
+(the `main` ruleset requires `Cloudflare Pages` and `build (24.x)`). The native `.env` and `yarn.lock` deny rules in
+`.claude/settings.json` left with it; `AGENTS.md` does not replace them. The `CLAUDE_CODE_OAUTH_TOKEN` repository secret
+was not deleted here. Earlier entries that mention `.claude/` or `CLAUDE.md` describe the state at the time.
