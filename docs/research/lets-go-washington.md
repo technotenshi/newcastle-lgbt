@@ -1,6 +1,6 @@
 # Let's Go Washington Research
 
-**Last Updated:** November 10, 2026
+**Last Updated:** December 3, 2026
 
 **Sources:** Washington Public Disclosure Commission filings, Washington State Standard, Seattle Times, OPB, KUOW, Fox 13, King 5, ACLU of Washington
 
@@ -143,15 +143,13 @@ Let's Go Washington submitted 2.6 million signatures for its six 2024 initiative
 
 ### IL26-638: Sex Verification Requirement for Girls' School Sports
 
-**What it does:**
-- Prohibits transgender girls from competing in female-only public school athletic competitions
-- Requires schools to verify a student's "biological sex" via healthcare provider documentation for athletic eligibility
-- Applies to all female-only/girls' athletics in public schools
-- Would require recurring verification (described as "on a recurring basis" per ACLU)
+**What it would do if allowed to take effect:**
+- Bar transgender girls from girls-only individual or team competitions in school sports with separate classifications for girls and boys.
+- Require a signed statement from the student's personal health care provider as part of the sports physical, based on reproductive anatomy, genetic makeup or the student's normally produced testosterone levels. [Section 3 of the initiative](https://lawfilesext.leg.wa.gov/Biennium/2027-28/Pdf/Initiatives/Initiatives/INITIATIVE%20IL26-638.SL.pdf) does not specify an exam or lab test.
 
 **Impact on LGBTQ+ students:**
 - **Forced disclosure/outing:** Transgender and gender-nonconforming students seeking to participate in sports consistent with their gender identity would be forced to disclose their sex to school and healthcare providers, potentially outing them to family/community against their wishes
-- **Medical privacy violation:** Requires clinically unnecessary intimate examinations (per ACLU characterization) solely for athletic eligibility
+- **Medical privacy risk:** [Washington medical groups warned](https://wsma.org/latest-news/washington-medical-organizations-support-pause-on-implementation-of-i-638/) that the verification requirement could prompt clinically unnecessary intimate exams or testing.
 - **Stigma and bullying:** Increases risk of stigmatization and bullying of visibly transgender/gender-nonconforming students
 - **Exclusion:** Prevents transgender girls from participating in girls' sports even if they meet all other eligibility criteria
 
@@ -424,6 +422,20 @@ How the blocked pages were read (November 11 review round): washingtonstatestand
 - ACLU of Washington press release and case page (opened through `web_extract` on November 11, identical wording; not cited in the article): https://www.aclu-wa.org/press-releases/nonprofits-and-families-sue-state-over-transgender-sports-ban-initiative/
 - Complaint on the form: para. 5.21 (districts may use WIAA's model form or their own; only the provider-completed medical eligibility form goes to the school), 5.23 (Seattle's form is substantially the same as the model), 5.24 (the model form has no sex field).
 - Washington State Attorney General contact page (opened, supports that correspondence to the office is subject to public disclosure): https://www.atg.wa.gov/contactus.aspx
+
+---
+
+## Timeline
+
+- November 18, 2026: WIAA announced that athletes with a valid physical could submit a separate verification form instead of getting another physical if I-638 took effect. [1]
+- December 3, 2026: King County Superior Court Judge Maureen McKee blocked I-638 in full pending further order, preserving existing eligibility rules and barring the new verification requirement. [2]
+- December 3, 2026: WIAA said it removed the I-638 verification form and restored its previous sports physical forms. [3]
+
+[Local coverage and next steps for families](../../content/news/20261203-01-court-pauses-i638-school-sports.md)
+
+1. [WIAA's November 18 implementation update](https://www.wiaa.com/an-update-on-the-wiaas-implementation-of-i-638/)
+2. [King County Superior Court preliminary injunction, pp. 18–19](https://cdn.kingcounty.gov/-/media/king-county/depts/superior-court/documents/judge-staff/doe-v-state--order-granting-preliminary-injunction.pdf)
+3. [WIAA's December 3 update after the injunction](https://www.wiaa.com/wiaa-provides-updated-guidance-on-initiative-638/)
 
 ---
 
