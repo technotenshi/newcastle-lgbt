@@ -1,5 +1,5 @@
 ---
-title: "Polls Say Voters Rejected Anti-Trans Campaign Ads. What They Prove, and What They Don't"
+title: "Polls Find Many Voters Disliked Anti-Trans Campaign Ads. What They Prove, and What They Don't"
 date: "2026-11-16"
 order: 1
 slug: "anti-trans-ads-polling"
@@ -11,7 +11,7 @@ imageHeader:
   alt: "Two new polls say voters disliked anti-trans campaign ads, but what can they actually prove?"
 ---
 
-:Dateline Two polls released after the election found that many voters disliked Republicans' campaigns against trans people: in one, 37% of midterm voters said ads about trans issues made them less likely to back a candidate and 18% said more likely.[^1] Republicans spent an estimated $183 million on TV ads attacking Democrats over transgender issues through October 25, but the polls do not prove those ads cost anyone a race.[^2] They do give you something to say to your representatives: many voters did not welcome this campaign, so it is no reason to abandon trans people.
+:Dateline Two polls released after the election found that many voters disliked Republicans' campaigns against trans people: in one, 37% of midterm voters said ads about trans issues made them less likely to back a candidate and 18% said more likely.[^1] Republicans spent an estimated $183 million on TV ads attacking Democrats over transgender issues through October 25, but the polls do not prove those ads cost anyone a race.[^2] Newcastle neighbors can use what the polls do show when they write to their legislators: many voters did not welcome this campaign, so it is no reason to abandon trans people.
 
 *This article reflects reporting available through November 16, 2026.*
 
@@ -49,9 +49,9 @@ Erin Reed of Erin in the Morning wrote on November 16 that the Republican focus 
 
 ## King County voters were rejecting I-638 while it led statewide
 
-Washington is one of nine states GLAAD grouped as having heavy anti-trans ad spending or ballot measures.[^1] In the state's November 6 count, Initiative 638 was passing statewide with 56.50% Yes, while King County, which includes Newcastle, was rejecting it with 57.81% No. Counting was still under way, so these figures will change.[^8] The polls asked about candidates' ads, not about I-638, so they cannot explain why a ban on trans girls in girls' school sports was passing even as voters said they disliked this kind of campaign. This site [opposed I-638](/news/2026/10/28/washington-election-transgender-rights) and that has not changed.
+Washington is one of nine states GLAAD grouped as having heavy anti-trans ad spending or ballot measures.[^1] In the state's November 6 count, Initiative 638 was passing statewide with 56.50% Yes. King County, which includes Newcastle, was rejecting it with 57.30% No in its November 5 update, the latest county count preserved in our records. Counting was still under way, so these figures will change.[^8] The polls asked about candidates' ads, not about I-638, so they cannot explain why the measure was passing even as voters said they disliked this kind of campaign. I-638 would bar "biologically male students" from girls-only school sports, using sex assigned at birth, so it bars trans girls. It would also require a health care provider to verify a student's "biological sex."[^9] This site [opposed I-638](/news/2026/10/28/washington-election-transgender-rights) and that has not changed.
 
-I-638 is in court. Parents, educators and TransFamilies have sued to stop it. Our [report on the lawsuit](/news/2026/11/10/i638-lawsuit-filed-king-county) covers their claims and what you can do.
+Parents, the nonprofit TransFamilies and the Washington Education Association sued the state on November 9 in King County Superior Court to block I-638.[^10] Our [report on the lawsuit](/news/2026/11/10/i638-lawsuit-filed-king-county) covers their claims and what you can do.
 
 ## Tell your representatives what the polls show
 
@@ -68,4 +68,6 @@ Find your [U.S. representative](https://www.house.gov/representatives/find-your-
 [^5]: Runnels, A. (2026, November 13). Transgender Texans feel "unbridled joy," renewed hope after Democratic midterm wins. *The Texas Tribune*. [https://www.texastribune.org/2026/11/13/texas-transgender-lgbtq-midterm-elections/](https://www.texastribune.org/2026/11/13/texas-transgender-lgbtq-midterm-elections/)
 [^6]: Villarreal, D. (2026, November 10; updated November 12). Most voters saw GOP's $400 million in anti-trans ads as "strange and over the top," study shows. *LGBTQ Nation*. [https://www.lgbtqnation.com/2026/11/most-voters-saw-gops-400-million-in-anti-trans-ads-as-strange-and-over-the-top-study-shows/](https://www.lgbtqnation.com/2026/11/most-voters-saw-gops-400-million-in-anti-trans-ads-as-strange-and-over-the-top-study-shows/)
 [^7]: Reed, E. (2026, November 16). *Voters found Republican trans obsession "strange," cost them the election according to new polls*. Erin in the Morning. [https://www.erininthemorning.com/p/voters-found-republican-trans-obsession](https://www.erininthemorning.com/p/voters-found-republican-trans-obsession)
-[^8]: Washington Secretary of State. (2026, November 6, 7:09 p.m. PST). *2026 general election results export (JSON)*. The file updates as counting continues, so a later download shows different totals. [https://results.votewa.gov/cdn/results/washington/export-20261103.json](https://results.votewa.gov/cdn/results/washington/export-20261103.json)
+[^8]: Washington Secretary of State. (2026, November 6, 7:09 p.m. PST). *2026 general election results export (JSON)*. The live file updates as counting continues, so a later download shows different totals. Statewide I-638 counts as of that export are preserved in [Newcastle LGBTQ+ research snapshot, November 6](https://github.com/technotenshi/newcastle-lgbt/blob/main/docs/research/2026-election-results-snapshot-nov6.csv), and the King County November 5 update is recorded in the [election research notes](https://github.com/technotenshi/newcastle-lgbt/blob/main/docs/research/2026-election-results.md). [https://results.votewa.gov/cdn/results/washington/export-20261103.json](https://results.votewa.gov/cdn/results/washington/export-20261103.json)
+[^9]: Washington Office of the Secretary of State. (2026). *Initiative IL26-638: Full text*. [https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-638%20fulltext.pdf](https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-638%20fulltext.pdf)
+[^10]: *J. Doe A v. State of Washington*, complaint for declaratory judgment and injunctive relief, with Exhibit A (Wash. Super. Ct. King County dated Nov. 9, 2026). [https://legalvoice.org/wp-content/uploads/2026/11/IL-26-638-Complaint-w-Ex-A.pdf](https://legalvoice.org/wp-content/uploads/2026/11/IL-26-638-Complaint-w-Ex-A.pdf)
