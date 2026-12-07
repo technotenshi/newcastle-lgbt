@@ -1094,3 +1094,13 @@ Angie removed Claude Code from this machine. The repo's `.claude/` folder, the t
 (the `main` ruleset requires `Cloudflare Pages` and `build (24.x)`). The native `.env` and `yarn.lock` deny rules in
 `.claude/settings.json` left with it. `AGENTS.md` still states the `.env` and lockfile rules, but nothing enforces them now. The `CLAUDE_CODE_OAUTH_TOKEN` repository secret
 was not deleted here. Earlier entries that mention `.claude/` or `CLAUDE.md` describe the state at the time.
+
+## 2026-12-07 Time-bounded audit exceptions for tar 7.5.22
+
+The dependency audit job fails on `main` and on deploy PR #582 with 22 high-severity reports against tar 7.5.22. Raising tar
+to 8.0.0 (Renovate PR #555) fails: node-gyp 12.2.0 passes tar's `extract` a stream, tar 8 rejects it, and better-sqlite3
+cannot build (reproduced in Docker and in #555's CI). The upstream fix, nodejs/node-gyp#3396, was still open. Angie chose
+22 register rows in `docs/maintenance/audit-exceptions.md` over a local node-gyp patch or leaving the job red. All rows
+share the review date 2026-12-21 and a rationale checked against the installed node-gyp and node-pre-gyp code: tar is
+reached only at install time, not by the static site. Two reports need more than tar 8.0.0 or have a 7.x fix, and the
+notes list the minimum for each. Remove the rows when node-gyp supports tar 8 and the resolutions move.
