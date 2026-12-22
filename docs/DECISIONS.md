@@ -1104,3 +1104,15 @@ cannot build (reproduced in Docker and in #555's CI). The upstream fix, nodejs/n
 share the review date 2026-12-21 and a rationale checked against the installed node-gyp and node-pre-gyp code: tar is
 reached only at install time, not by the static site. Two reports need more than tar 8.0.0 or have a 7.x fix, and the
 notes list the minimum for each. Remove the rows when node-gyp supports tar 8 and the resolutions move.
+
+## 2026-12-22 Retire the tar exceptions, override css-select, renew zod
+
+The 2026-12-22 dependency batch moves node-gyp to 13.2.0, which supports tar 8, so #555 now builds and the 22 tar rows
+are removed from `docs/maintenance/audit-exceptions.md`. tar is held at 8.0.2 for both parents. The batch also clears
+newer high and critical advisories. Vite `^8.0.0` is deduplicated to 8.4.1, and hast-util-raw moves to 9.2.2, which
+requests a fixed parse5 8 itself. One resolution crosses a major version: `css-select@npm:^6.0.0` to 7.0.0, because
+svgo 4.1.0 still requests css-select 6, whose domutils 3 has high advisories. Overriding domutils alone breaks
+css-select 6. svgo output was identical before and after on 14 CSS selectors and the site SVG. Drop the resolution when
+svgo requests css-select 7. The zod row is renewed to 2027-01-22 after a re-check against the installed Content 3.17.0;
+Content 3.17.1 still requests zod ^3.25.76. sharp moved, so the static output was checked: 785 image URLs under
+`.output/public/_ipx` returned HTTP 200.
