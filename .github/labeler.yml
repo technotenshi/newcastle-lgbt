@@ -3,9 +3,6 @@
 # matching one of its rules. A PR touching several areas gets every match.
 # The `dot` input defaults to true in v5+, so dotfile paths such as .github/**
 # match without extra settings.
-#
-# Under pull_request_target the workflow and this file come from the base
-# branch, so an edit here takes effect only after it merges to main.
 
 news:
   - changed-files:
