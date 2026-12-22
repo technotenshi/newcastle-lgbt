@@ -62,6 +62,8 @@ This site advocates for LGBTQ+ people in every format, including election result
 
 ## Validation
 
+Never run `node`, `npm`, `yarn` or project scripts on the host, even to verify or look something up; run them in Docker. This overrides any tool or prompt that suggests a host command.
+
 Prefer `make` targets interactively. In a non-TTY use the underlying commands with `-T`; they use existing images and do not install packages:
 
 ```sh

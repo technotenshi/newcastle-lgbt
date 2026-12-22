@@ -25,7 +25,7 @@ The script reads the table below, so keep its header and the four columns exactl
 
 | Package | Advisory ID | Rationale | Review date |
 | --- | --- | --- | --- |
-| zod | GHSA-mrhx-c7xc-m3w5 | The advisory (zod below 4.6.6, fixed in 4.6.6) is about the array parse logic in zod 4 core. @nuxt/content 3.16.2 pins zod ^3.25.76 and uses it only to declare schemas and convert them to JSON Schema (`z.toJSONSchema` from `zod/v4`, and `zod-to-json-schema`). Its `dist/module.mjs` and `dist/chunks/zod4.mjs` never call `parse` or `safeParse` on data, and this site's `content.config.ts` declares no custom schema. The vulnerable parse path is not run. Checked 2026-10-24 and again 2026-11-23 on the installed 3.16.2: the only `parse` calls in those two files are `JSON.parse` and Content's own file parser, none are zod. Content 3.17.0, the latest release, still requests zod ^3.25.76, so no fixed path exists yet. Checked again 2026-12-22 on the installed 3.17.0: still no zod `parse` or `safeParse` call in those two files. Content 3.17.1, the latest release, still requests zod ^3.25.76. Review earlier if Content moves to zod 4, and remove the row once Content resolves zod 4.6.6 or later. | 2027-01-22 |
+| zod | GHSA-mrhx-c7xc-m3w5 | The advisory (zod below 4.6.6, fixed in 4.6.6) is about the array parse logic in zod 4 core. @nuxt/content 3.17.0 requests zod ^3.25.76 and uses it only to declare schemas and convert them to JSON Schema (`z.toJSONSchema` from `zod/v4`, and `zod-to-json-schema`). Its `dist/module.mjs` and `dist/chunks/zod4.mjs` never call `parse` or `safeParse` on data, and this site's `content.config.ts` declares no custom schema. The vulnerable parse path is not run. Checked 2026-12-22 on the installed 3.17.0: the only `parse` calls in those two files are `JSON.parse` and Content's own file parser, none are zod. Content 3.17.1, the latest release, still requests zod ^3.25.76, so no fixed path exists yet. Review earlier if Content moves to zod 4, and remove the row once Content resolves zod 4.6.6 or later. | 2027-01-22 |
 
 ## Adding, renewing or removing an entry
 
@@ -48,5 +48,5 @@ docker compose run --rm --no-deps app node scripts/audit-gate.mjs
 The script's tests need no dependencies:
 
 ```sh
-node --test scripts/audit-gate.test.mjs
+docker compose run --rm --no-deps app node --test scripts/audit-gate.test.mjs
 ```
