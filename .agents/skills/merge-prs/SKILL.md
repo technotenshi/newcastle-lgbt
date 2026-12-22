@@ -85,8 +85,12 @@ If PR numbers **were** provided, proceed with those.
 For each requested PR number, run:
 
 ```bash
-gh pr view <N> --json number,title,headRefName,state,mergeable,mergeStateStatus
+gh pr view <N> --json number,title,headRefName,baseRefName,state,mergeable,mergeStateStatus
 ```
+
+A PR whose `baseRefName` is not `main` is stacked: merging its head also merges every unmerged
+commit of its base branch. List them with `git log origin/main..pr-<N>-tmp --oneline` and get the
+user's approval for those commits before merging, even when they asked for all PRs.
 
 Build a validation table:
 
@@ -223,6 +227,11 @@ apply only the exact PR-requested version/range with the operation appropriate t
 - For a direct dependency, preserve/apply the PR's exact manifest descriptor and run Yarn install; if an explicit upgrade is necessary, pass the exact intended package version/range to `yarn up`, never an unversioned package name.
 - For a transitive/lockfile-only change, inspect the parents' actual requests and select a supported recursive-resolution operation or the PR's scoped resolution. A recursive re-resolution can select newer releases than the PR intended, so compare every resulting version with the captured PR intent and reject unexpected movement. Do not turn a transitive fix into a new direct dependency.
 - Verify the final manifest and generated lockfile against every requested PR, preserving unrelated pins. If Yarn cannot produce the intended graph through a supported operation, stop and report it rather than silently broadening the requested bump.
+
+A `resolutions` entry that forces a dependency across a major version needs a test through the
+parent's real call path (for example, parse Markdown containing HTML blocks when overriding a
+parser). A passing install, lint and build do not exercise it. Prefer updating the parent to a
+release that requests the fixed version.
 
 Then re-run `yarn install` once more to confirm `yarn.lock` is stable (no further changes), and
 commit the result as its own fixup commit — don't fold it silently into an unrelated merge commit.
