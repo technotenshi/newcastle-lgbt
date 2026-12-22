@@ -1116,3 +1116,10 @@ css-select 6. svgo output was identical before and after on 14 CSS selectors and
 svgo requests css-select 7. The zod row is renewed to 2027-01-22 after a re-check against the installed Content 3.17.0;
 Content 3.17.1 still requests zod ^3.25.76. sharp moved, so the static output was checked: 785 image URLs under
 `.output/public/_ipx` returned HTTP 200.
+
+## 2026-12-22 Run the PR labeler on pull_request
+
+Every Labeler run since 2026-12-03 ended in `startup_failure`, because GitHub now blocks `pull_request_target` by default
+in public repositories. The workflow moves to `pull_request` instead of adding an Actions policy that re-allows the
+blocked event. No pull request here had come from a fork, and a fork's token cannot write labels under `pull_request`, so
+fork PRs are skipped and need labels by hand.
