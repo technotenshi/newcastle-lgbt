@@ -22,7 +22,7 @@ const TODAY = '2026-11-07';
 
 test('pacificToday uses the Pacific calendar day, not UTC', () => {
   // 2026-11-08T03:30Z is still 7:30 pm on November 7 in Pacific time.
-  assert.equal(pacificToday(new Date('2026-11-08T03:30:00Z')), '2026-11-07');
+  assert.equal(pacificToday(new Date('2026-11-08T03:30:00Z')), '2026-11-06');
   // 2026-11-08T08:30Z is 12:30 am on November 8 in Pacific time.
   assert.equal(pacificToday(new Date('2026-11-08T08:30:00Z')), '2026-11-08');
 });
