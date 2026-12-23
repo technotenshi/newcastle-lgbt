@@ -312,7 +312,7 @@ Dellit, paragraph 12 [11]:
 - September 2, 2026: States challenge the CMS rule. [32]
 - October 13, 2026: CMS rule takes effect. [31]
 - November 13, 2026: Government appeals the Oregon judgment. [28]
-- December 9, 2026: Ninth Circuit affirms the Washington injunction. [1] Site coverage: pending issue #594.
+- December 9, 2026: Ninth Circuit affirms the Washington injunction. [1] Site coverage: [December 23, 2026 article](../../content/news/20261223-01-ninth-circuit-gender-affirming-care-funding.md).
 
 ## Sources
 
