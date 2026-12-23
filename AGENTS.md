@@ -36,7 +36,7 @@ This site advocates for LGBTQ+ people in every format, including election result
 3. Copy quotes from retrieved text: complete sentences or explicit ellipses, only the speaker's words. Footnotes must support the attached claim. Check imported descriptors, biographical facts, counts, roles and dates against a second source.
 4. Apply the checklist's limits on absolutes, inferred motives, promised lawsuits and blame before checking the legal process. Hostile “biological female/male/sex/women” phrasing belongs only in attributed direct quotations or proper titles, never our own voice, headlines, captions or teasers.
 5. Cite specific external facts using `[^N]` in first-appearance order; reuse source numbers. End with numeric `[^N]: ...` definitions under `## Sources`, full APA7 entries. Events use the event guide's CTA rather than a Sources section.
-6. Run `fact-check`, then `content-check`, then [the content-reviewer checklist](.agents/agents/content-reviewer.md) for news. For events, verify source details and run `content-check` and the applicable reviewer checks. Fix every Critical and Major finding; disclose anything unverified. Lint/build do not check facts.
+6. Run `fact-check`, then `content-check`, then [the content-reviewer checklist](.agents/agents/content-reviewer.md) for news. For events, verify source details and run `content-check` and the applicable reviewer checks. A separate agent that did not write the article must fact-check it against its sources before commit; self-review does not count. Fix every Critical and Major finding; disclose anything unverified in the report or PR body. Lint/build do not check facts.
 7. Inspect every new/replaced image visually and verify dimensions. A prompt, filename or image tool with no description is not verification. Use another viewing method or mark the image unverified. Actual generation uses local `codex exec` through `generate-images`, not a bespoke API script.
 8. Run the validation below, use `pr` for a PR body, and distinguish source limitations from passed checks. Do not create a PR unless requested.
 9. For review comments, fix first and reply to each comment with the fix and the source actually re-read. Never claim “confirmed” from a source you did not open.
@@ -69,7 +69,8 @@ Prefer `make` targets interactively. In a non-TTY use the underlying commands wi
 ```sh
 docker compose run --rm --no-deps -T --pull never app yarn lint
 docker compose run --rm --no-deps -T --pull never app node scripts/verify-agent-docs.mjs
-docker compose run --rm --no-deps -T --pull never app node --test scripts/audit-gate.test.mjs scripts/election-results.test.mjs scripts/election-results-render.test.mjs scripts/news.test.mjs
+docker compose run --rm --no-deps -T --pull never app node --test scripts/audit-gate.test.mjs scripts/election-results.test.mjs scripts/election-results-render.test.mjs scripts/news.test.mjs scripts/verify-content.test.mjs
+docker compose run --rm --no-deps -T --pull never app node scripts/verify-content.mjs content/news/<changed>.md
 docker compose run --rm --no-deps -T --pull never app yarn build
 docker compose run --rm --no-deps -T --pull never app node scripts/verify-social-images.mjs
 ```

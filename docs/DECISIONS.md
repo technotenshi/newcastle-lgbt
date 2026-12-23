@@ -1123,3 +1123,19 @@ Every Labeler run since 2026-12-03 ended in `startup_failure`, because GitHub no
 in public repositories. The workflow moves to `pull_request` instead of adding an Actions policy that re-allows the
 blocked event. No pull request here had come from a fork, and a fork's token cannot write labels under `pull_request`, so
 fork PRs are skipped and need labels by hand.
+
+## 2026-12-22 Liberty Club America dossier: drop X-only claims
+
+The owner does not allow X/Twitter as a source, including proxies such as fxtwitter. The November 10 research used
+one, so `docs/research/tpusa-club-america-cls-2026.md` now lists every claim that rests only on X as unverified and
+excluded from article text. Claims that independent outlets have since reported are cited to those outlets.
+
+## 2026-12-22 Articles state findings, not the checking
+
+The owner does not want verification narrated in articles ("we found no record", "we did not determine"), sections that grade another publication, or a harm that reaches everyone framed as only an LGBTQ+ concern. `docs/editorial-checklist.md` now says so.
+
+## 2026-12-22 Content checks run in CI
+
+Three wording problems reached the owner and two Critical errors passed an author's own review. `scripts/verify-content.mjs` now
+checks news articles that a pull request adds or changes. Unchanged older articles are not checked, so editing one means fixing what it
+reports. The news and election tests now run in CI, and articles need a fact-check by an agent that did not write them.

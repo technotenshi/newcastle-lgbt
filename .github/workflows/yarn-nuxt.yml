@@ -48,6 +48,18 @@ jobs:
       - name: Lint
         run: yarn lint
 
+      - name: Unit tests
+        run: node --test scripts/election-results.test.mjs scripts/election-results-render.test.mjs scripts/news.test.mjs scripts/verify-content.test.mjs
+
+      - name: Verify changed news articles
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          files=$(git diff --name-only --diff-filter=AMR "$BASE_SHA" HEAD -- 'content/news/*.md')
+          if [ -n "$files" ]; then node scripts/verify-content.mjs $files; fi
+
       - name: Verify agent documentation
         run: |
           node --test scripts/verify-agent-docs.test.mjs
