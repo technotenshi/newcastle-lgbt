@@ -49,7 +49,7 @@ jobs:
         run: yarn lint
 
       - name: Unit tests
-        run: node --test scripts/election-results.test.mjs scripts/election-results-render.test.mjs scripts/news.test.mjs scripts/verify-content.test.mjs
+        run: node --test scripts/audit-gate.test.mjs scripts/election-results.test.mjs scripts/election-results-render.test.mjs scripts/news.test.mjs scripts/verify-content.test.mjs
 
       - name: Verify changed news articles
         if: github.event_name == 'pull_request'
