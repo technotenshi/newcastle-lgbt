@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { checkArticle } from './verify-content.mjs';
+import { checkArticle, readingGrade } from './verify-content.mjs';
 
 const ALT = 'Neighbors of several backgrounds talk together outside a city hall.';
 
@@ -76,4 +76,17 @@ test('does not backtrack on a long run of indented blank lines', () => {
   const started = Date.now();
   checkArticle(text);
   assert.ok(Date.now() - started < 1000);
+});
+
+test('scores plain prose below dense prose', () => {
+  const plain = readingGrade(article('The city has a plan. You can read it. Tell them what you think.'));
+  const dense = readingGrade(article('Municipal administrators unilaterally implemented comprehensive surveillance infrastructure notwithstanding considerable constitutional ambiguity.'));
+  assert.ok(plain < 5, `plain was ${plain}`);
+  assert.ok(dense > 15, `dense was ${dense}`);
+});
+
+test('leaves quotations, headings and sources out of the reading grade', () => {
+  const plain = article('We can go.');
+  const padded = article('We can go. "Notwithstanding considerable constitutional ambiguity."\n\n## Extraordinarily Complicated Institutional Heading\n\n> Administrators unilaterally implemented infrastructure.\n\n## Sources\n\n[^1]: Incomprehensibly elaborate bibliographical documentation.');
+  assert.equal(readingGrade(padded), readingGrade(plain));
 });

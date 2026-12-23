@@ -11,6 +11,41 @@ const RESEARCH_NARRATION = /\b(?:we (?:have )?(?:found (?:no|none|nothing)|did n
 
 const lineNumber = (text, index) => text.slice(0, index).split('\n').length;
 
+const syllables = (word) => {
+  const lower = word.toLowerCase().replace(/[^a-z]/g, '');
+  if (lower.length <= 3) return 1;
+  const groups = lower.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/, '').replace(/^y/, '').match(/[aeiouy]{1,2}/g);
+  return groups?.length ?? 1;
+};
+
+// Flesch-Kincaid grade of our own body prose: quotations, headings and citations are left out.
+// A guideline for the writer (see "Reading level" in docs/content-authoring.md), never a failure.
+export function readingGrade(text) {
+  const body = text.replace(/^---\n[\s\S]*?\n---\n/, '').split(/^## Sources[ \t]*$/m)[0];
+  let words = 0;
+  let sentences = 0;
+  let total = 0;
+  for (const line of body.split('\n')) {
+    if (/^(?:#|>|::|\|)/.test(line)) continue;
+    const prose = line
+      .replace(/^:Dateline\s*|^\s*(?:[-*]|\d+\.)\s+/, '')
+      .replace(/\[\^\d+\]/g, '')
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+      .replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, '')
+      .replace(/\b([ap])\.m\./gi, '$1m')
+      .replace(/(\d)[.,](\d)/g, '$1$2');
+    for (const sentence of prose.split(/[.!?]+(?:\s|$)/)) {
+      const found = sentence.match(/[A-Za-z0-9][\w'’-]*/g);
+      if (!found) continue;
+      sentences += 1;
+      words += found.length;
+      total += found.reduce((sum, word) => sum + syllables(word), 0);
+    }
+  }
+  if (!sentences) return 0;
+  return Math.round((0.39 * (words / sentences) + 11.8 * (total / words) - 15.59) * 10) / 10;
+}
+
 export function checkArticle(text) {
   const problems = [];
   const match = /^---\n([\s\S]*?)\n---\n/.exec(text);
@@ -66,7 +101,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const files = process.argv.slice(2);
   let failed = 0;
   for (const file of files) {
-    const problems = checkArticle(readFileSync(file, 'utf8'));
+    const text = readFileSync(file, 'utf8');
+    console.log(`${file}: reading grade ${readingGrade(text)} (guideline: 10 or lower)`);
+    const problems = checkArticle(text);
     if (problems.length) failed += 1;
     for (const problem of problems) console.error(`${file}: ${problem}`);
   }
