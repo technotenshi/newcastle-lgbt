@@ -1139,3 +1139,10 @@ The owner does not want verification narrated in articles ("we found no record",
 Three wording problems reached the owner and two Critical errors passed an author's own review. `scripts/verify-content.mjs` now
 checks news articles that a pull request adds or changes. Unchanged older articles are not checked, so editing one means fixing what it
 reports. The news and election tests now run in CI, and articles need a fact-check by an agent that did not write them.
+
+## 2026-12-23 Dated updates on the March 19 and September 6 gender-affirming care articles
+
+Both said the Ninth Circuit appeal was pending. Each now has one dated update on the December 9 ruling and links the new
+article (#594). The September 6 update also reports the federal government's November 13 appeal of the Oregon judgment, which
+that article treated as a settled win. Dates and slugs are unchanged. The March 19 article keeps its bulleted source list and
+adds two footnotes for the update.

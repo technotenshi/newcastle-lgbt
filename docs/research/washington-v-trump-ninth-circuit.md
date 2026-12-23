@@ -278,11 +278,10 @@ Dellit, paragraph 12 [11]:
 
 **Left out:** other providers or officials whose connection to this case rests only on press or aggregator mentions.
 
-## 11. Notes for updating the two earlier articles
+## 11. Updates made to the two earlier articles (issue #594, December 23, 2026)
 
-- **March 19 article:** says the case "is now pending." It also says the orders threatened "federal Medicaid funding" (§ 4 targets research and education grants [1]) and states the equal-protection violation in the site's own voice as the legal argument. It has **no `[^N]` footnotes**, only a bulleted `## Sources` list.
-- **September 6 article:** says "remains pending" under "A Campaign in Stages" and "still-pending Ninth Circuit" in the conclusion. Its Oregon paragraphs omit the November 13 appeal.
-- These are observations, not approved edits beyond what issue #594 authorizes.
+- **March 19 article:** has a dated update, a past-tense replacement for "is now pending," and two footnotes beside its bulleted `## Sources` list. It still says the orders threatened "federal Medicaid funding" (§ 4 targets research and education grants [1]) and states the equal-protection violation in the site's own voice as the legal argument.
+- **September 6 article:** has a dated update covering the ruling and the November 13 Oregon appeal; the "pending" sentences and the two Oregon "win" sentences are revised.
 
 ## 12. Limits and unverified items
 
@@ -312,7 +311,7 @@ Dellit, paragraph 12 [11]:
 - September 2, 2026: States challenge the CMS rule. [32]
 - October 13, 2026: CMS rule takes effect. [31]
 - November 13, 2026: Government appeals the Oregon judgment. [28]
-- December 9, 2026: Ninth Circuit affirms the Washington injunction. [1] Site coverage: pending issue #594.
+- December 9, 2026: Ninth Circuit affirms the Washington injunction. [1] Site coverage: [December 23, 2026 article](../../content/news/20261223-01-ninth-circuit-gender-affirming-care-funding.md).
 
 ## Sources
 
