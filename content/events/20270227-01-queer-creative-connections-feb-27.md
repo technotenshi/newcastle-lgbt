@@ -5,7 +5,7 @@ order: 1
 slug: "queer-creative-connections-feb-27"
 image:
   path: "assets/images/events/20270227-01-queer-creative-connections.png"
-  alt: "A diverse, all-ages group paints, crochets and models clay around a library table, one painter in the foreground wearing a rainbow wristband."
+  alt: "A diverse group paints, works with yarn and models clay around a library table, one painter in the foreground wearing a rainbow wristband."
 link:
   text: "More Information"
   target: "https://prideacrossthebridge.org/queer-creative-connections-description/"

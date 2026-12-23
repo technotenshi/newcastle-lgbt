@@ -5,7 +5,7 @@ order: 1
 slug: "pflag-renton-support-meeting-feb-3"
 image:
   path: "assets/images/events/20270203-01-pflag-renton-support-meeting.png"
-  alt: "Illustration of diverse adults chatting over mugs on sofas in a plant-filled room, an older man with his arm around a younger woman beside someone in a light blue, pink and white scarf."
+  alt: "Illustration of diverse adults chatting over mugs on sofas in a plant-filled room, an older man with his arm around a younger woman, and someone in the foreground wearing a light blue, pink and white headscarf."
 link:
   text: "Register"
   target: "https://www.pflagseattle.org/event/february-renton-support-meeting-in-person/"
