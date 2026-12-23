@@ -14,6 +14,12 @@ This does not license inaccuracy; it raises the bar for it. To be usefully criti
 - **Reach a conclusion.** An article should end with a synthesized, evidence-backed assessment of what the policy does and who it harms, not stop after listing "arguments for" and "arguments against" as if the piece had no point of view.
 - **Name the people responsible, not just the institution, when the evidence supports it.** This site is not afraid to name a donor, legislator, spokesperson, executive, or candidate by name when a source ties them directly to the statement, vote, donation, or decision in question. Don't retreat to "a spokesperson said" or "the campaign claimed" when the record names who actually said or did it. The evidentiary bar does not change: a quote needs a source, a donation needs a filing, a vote needs a roll call. Naming a specific person is not itself the risk; naming one without a credible source is.
 
+### Keep the checking out of the article
+
+- **Fact-check before writing, then state what is true.** No "we read", "we found no record", "we did not determine" or similar. Drop a claim we cannot support, or say what officials have not disclosed. Limits of the research go in the dossier or PR body.
+- **Aim criticism at government.** Do not add a section grading another publication's claims.
+- **When a harm reaches everyone, say everyone** in titles, teasers and headings, then name the added LGBTQ+ risk.
+
 ### The stance applies to every format, including results and news updates
 
 We are an LGBTQ+ advocacy site, not a neutral news outlet. We are always critical of actions, laws, policies and officials that harm LGBTQ+ people: before a vote, after it, and whichever way it goes. Results snapshots, explainers, briefs and news updates carry the same stance as opinion and analysis pieces. A neutral, wire-service tone in "just the results" coverage is a failure of this checklist. It is not a safe default.
@@ -354,7 +360,7 @@ The first draft of the November 6 I-638 article drew 19 inline review comments a
 - **Quotes come from the fetched text (item 16).** Quote full sentences or cut at an ellipsis, and never close a mid-sentence cut with a period. Quote only the speaker's words, and write the reporter's paraphrase as paraphrase (a doctor's "I do a separate exam" is a quote; the rest of the paragraph is not). When two of our articles quote the same sentence, they must agree.
 - **The footnote must contain the claim (item 16).** A quote from a November 5 statement cannot cite a July article. Place each marker on the sentence its source supports, and when a source is added the later footnotes renumber.
 - **A mind-reading verb needs a document (item 11).** "Its backers know it" asserts a state of mind. Set the initiative's own findings against the evidence instead.
-- **Date every status claim.** "No lawsuit has been announced" becomes "As of November 6, we found no announced lawsuit", and a source's "pending litigation" line is reported as unexplained rather than ignored.
+- **Date every status claim, or leave it out.** Include a status claim only when readers need it, date it, and attribute it to the record ("The November 6 docket lists no lawsuit"). Do not print what our research failed to find.
 - **Court cases: cite the opinion and state the holding in its words.** Name the case, cite the opinion, and say how the court split. A radio summary of a Supreme Court ruling is a lead. A fractured state court (a four-justice lead opinion, four concurrences in the result) is described as fractured.
 - **Responsibility sections include the bodies that write the rules.** The text put the policies on school boards and a "voluntary nonprofit entity", which means WIAA. Name every body that will draft the form, then target the call to action at them.
 - **Conclusions stay inside the evidence (items 12, 17).** "Will not make a single girl safer", "a subject of inspection" and promises that neighbors will fight "in court" claimed more than the article had shown. State the demonstrated harm instead: a medical barrier for every girl on a school team and exclusion for trans girls.
