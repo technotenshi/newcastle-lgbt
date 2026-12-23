@@ -8,7 +8,8 @@
 
 - **Say:** a divided panel (2 to 1) affirmed a **preliminary** injunction, holding the plaintiffs are **likely** to succeed on a **separation-of-powers** claim. The injunction covers **Washington, Oregon, Minnesota and Colorado**. The equal-protection claim was **not decided** on appeal. [1]
 - **Do not say** the court finally struck down the orders, ruled on the merits with finality, decided equal protection, or protected care nationwide under this case. [1]
-- **Do not say** "care is protected only in four states." A separate Maryland injunction in *PFLAG v. Trump* covers federal funding tied to care for people under 19 and was still being defended on appeal on December 11, 2026. [36][37]
+- **Do not say** "care is protected only in four states." A separate Maryland injunction in *PFLAG v. Trump* covers federal funding tied to medical care for people under 19 and was still being defended on appeal on December 11, 2026. [36][37][41]
+- **Do not say** that Maryland injunction protects all federal funding. It binds HHS and its subagencies, HRSA, NIH and NSF, not every federal agency. [41]
 - **Do not quote** "coalition is likely to prevail in its lawsuit" as the court's words. It is not in the opinion (section 6). [1][4]
 - **Do not say** Washington institutions lost grants under the orders without a separate source. The opinion says some grantees "did lose funding" and counts 17 CDC grants; the dissent says it "is not apparent" any terminations occurred in the plaintiff states. [1] UW Medicine's CEO described HRSA and CDC termination notices sent to UW researchers before the injunction and later rescinded; he did not identify a grant that stayed terminated. [11]
 - **Do not name** the three physician plaintiffs. They litigate as Physician 1, 2 and 3. [1]
@@ -200,7 +201,7 @@ Cautions: the release frames the harm as research funding and care for "young pe
 | Washington Times [17] | Stephen Dinan; December 9 | McKeown, Bress | Overstates ("violated the Constitution"). |
 | KING 5 [18] | Christian Balderas; 2026-12-10 11:52 AM PST | McKeown, Brown | Says "Thursday" (ruling was Wednesday). Its McKeown quotation "encroached on Congress' exclusive spending power" is **not in the opinion**. |
 | KIRO 7 [5] | Staff; December 10 | Brown | Section 6. |
-| LGBTQ Nation [19] | John Russell; December 10, 11:24 AM EST | McKeown, Brown, Rayfield | One McKeown quotation changes the court's words. Repeats a San Francisco Chronicle claim that the ruling reaches other Ninth Circuit states, which the opinion contradicts (p. 12, pp. 40-41). |
+| LGBTQ Nation [19] | John Russell; December 10, 11:24 AM EST | McKeown, Brown, Rayfield | Two McKeown quotations change the court's words. Repeats a San Francisco Chronicle claim that the ruling reaches other Ninth Circuit states, which the opinion contradicts (p. 12, pp. 40-41). |
 | KOIN [20] | Michaela Bourgeois; December 11, 1:45 PM PST | Rayfield, Brown | DOJ "did not immediately respond" to KOIN. |
 
 Other state releases: Oregon AG, December 9, quoting Dan Rayfield [12]; Minnesota AG, December 10, quoting Keith Ellison [13]. Both describe the care as for young people, which is narrower than the §§ 3(e)/(g) terms. [2]
@@ -228,7 +229,7 @@ Washington Times, LGBTQ Nation and KOIN refused a plain fetch and were read thro
 **Windows still open** (computed from the rules; re-verify before publication):
 
 - Rehearing or en banc petition: 45 days after judgment because the United States is a party (FRAP 40). That is January 23, 2027, a Saturday, so **January 25, 2027**, unless the court changes it. [21]
-- Certiorari: 90 days after judgment, **March 9, 2027**, or 90 days after rehearing is denied if a petition is filed. [22]
+- Certiorari: 90 days after judgment, **March 9, 2027**, or 90 days after rehearing is denied if a petition is filed. A Justice may extend the time by up to 60 days for good cause. [22]
 - The mandate issues 7 days after the rehearing window closes (FRAP 41). The injunction has been in force since February 28, 2025 regardless. [2][40]
 
 ## 9. How this relates to the other cases the site has covered
@@ -253,7 +254,7 @@ Washington v. Trump is a constitutional challenge to funding conditions in two e
 
 ### PFLAG v. Trump (Maryland), not requested but affects scope wording
 
-A March 2025 preliminary injunction bars conditioning or withholding federal funding over gender-affirming care for patients under 19 under EO 14168 § 3(g) and EO 14187 § 4. The Fourth Circuit refused to stay it (en banc denial May 21, 2026; the injunction's terms are taken from the concurrence to that order). [36] Plaintiffs' counsel asked the Fourth Circuit to affirm it on December 11, 2026. [37] The March 31, 2026 site article calls it nationwide; its current reach beyond the parties was not independently re-read from the injunction itself.
+The March 4, 2025 preliminary injunction bars HHS and its subagencies, HRSA, NIH and NSF (and their officials; not the President) from conditioning, withholding or terminating federal funding under EO 14168 § 3(g) or EO 14187 § 4 because a provider gives gender-affirming **medical** care to a patient under 19. It does not name EO 14168 § 3(e) or other agencies. [41] Its terms contain no geographic or party limit. The government asked the district court to narrow it to the named plaintiffs and declaring members; that second stay motion was denied April 1, 2026, and the Fourth Circuit refused a stay (en banc denial May 21, 2026). [36] Plaintiffs' counsel asked the Fourth Circuit to affirm it on December 11, 2026. [37] This supports the March 31, 2026 site article's "nationwide" only for the agencies listed.
 
 ## 10. Washington and Seattle-area stake
 
@@ -396,3 +397,5 @@ All retrieved December 22, 2026.
 [39] The Spokesman-Review. (2026, February 4). *Mary Bridge leaders cite 2 federal threats behind gender clinic closure*. https://www.spokesman.com/stories/2026/feb/04/mary-bridge-leaders-cite-2-federal-threats-behind-/
 
 [40] Fed. R. App. P. 41. https://www.law.cornell.edu/rules/frap/rule_41
+
+[41] Order granting preliminary injunction, *PFLAG v. Trump*, No. 8:25-cv-00337-BAH, Dkt. 116 (D. Md. March 4, 2025). https://storage.courtlistener.com/recap/gov.uscourts.mdd.575616/gov.uscourts.mdd.575616.116.0_1.pdf
