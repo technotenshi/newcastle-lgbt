@@ -136,7 +136,7 @@ Can say, with sources:
 - TPUSA requires national approval for campus speakers, claims ownership of chapter social accounts and may disassociate a chapter at its sole discretion.[6][7]
 - TPUSA opened its 2026 summit, with lodging, to students as young as 16, says its 2027 summit is open from 15, and publishes rules for minors.[8][9][13] High school Club America leaders attended in 2026.[10][12]
 - A speaker at that summit mocked Pride and trans-inclusive bathrooms, in remarks TPUSA itself published.[11]
-- If the allegation is included: Doyle says she was assaulted during the summit; she reported it to Rutgers police; TPUSA disputes that a sexual assault occurred, says it learned in October, and says a man involved was removed and disinvited. All attributed, with no suggestion that Liberty students were there.[14][15][16]
+- If the allegation is included: Doyle says she was assaulted during the summit; she reported it to Rutgers police; TPUSA disputes that a sexual assault occurred, says it learned in October, and says a man involved was removed the next day following what TPUSA calls an unrelated matter, was disinvited and is no longer affiliated. All attributed, with no suggestion that Liberty students were there.[14][15][16]
 - Regulation 4311's nonschool-person limit, the meeting facts, and the ask for uniform rules.
 
 Cannot say:
@@ -160,7 +160,7 @@ Cannot say:
 
 | Choice | Recommendation |
 |---|---|
-| Angle | Lead with what families can check: Liberty lists a chapter of a program whose national office holds control rights and opens summits with lodging to chapter leaders as young as 15. Give the allegation one attributed section, not the headline, because nothing ties it to Liberty |
+| Angle | Lead with what families can check: Liberty lists a chapter of a program whose national office holds control rights, opened its 2026 summit with TPUSA-provided lodging to chapter leaders from age 16, and takes 2027 summit applicants from age 15 (do not say 15-year-olds get lodging: the undated events FAQ says they arrange their own[8][13]). Give the allegation one attributed section, not the headline, because nothing ties it to Liberty |
 | LGBTQ+ stake | Use the Schneider remarks TPUSA published,[11] without saying Liberty students heard or share them |
 | Call to action | Before Jan 13, 2027: email the board or comment for a uniform, written student-direction and outside-adult rule for every club (which also protects GSAs); parents of chapter leaders read TPUSA's minor rules before approving CLS 2027 travel |
 | Naming | Name TPUSA; name Doyle once (she chose to speak on record) with her account and TPUSA's denial together; name Schneider for his quote. Do not name Carni while #577 is open, or any other person |
