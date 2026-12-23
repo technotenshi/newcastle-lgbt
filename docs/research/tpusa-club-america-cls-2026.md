@@ -13,7 +13,7 @@
 ## 1. Bottom line
 
 - Verified Dec 22: Liberty High School lists "Club America" (room 5240, 2nd and 4th Tuesdays, 3:00 PM).[1] TPUSA's press release and handbook say Club America is TPUSA's high school program.[5][6] The district page does not name TPUSA.
-- Verified without X: TPUSA's Chapter Leadership Summit (CLS) 2026, July 9 to 12 in Washington, D.C., was open to chapter leaders aged 16 to 26 with TPUSA-provided lodging,[9] and high school Club America leaders attended.[10][11] The next one (June 17 to 20, 2027, San Diego) says ages 15 to 25.[13]
+- Verified without X: TPUSA's Chapter Leadership Summit (CLS) 2026, July 9 to 12 in Washington, D.C., was open to chapter leaders aged 16 to 26 with TPUSA-provided lodging,[9] and high school Club America leaders attended.[10][12] The next one (June 17 to 20, 2027, San Diego) says ages 15 to 25.[13]
 - Changed since Nov 10: the Doyle allegation now has independent coverage (NJ.com, Arizona Republic, Daily Targum and others), a Rutgers University spokesperson confirmed the police report, and Prince George's County police said they had no record of a report as of mid-November.[15][16][17]
 - Not established: any link between Liberty's club and the summit, the video, or the incident.
 - Not supported by any source opened: the word "rape". TPUSA says people it interviewed were "adamant that no sexual assault occurred".[14]
@@ -74,7 +74,7 @@
 **Next school board meeting** (read Dec 22 from the district's pages and calendar)[19][20][21]
 
 - Wednesday, **January 13, 2027**, 6:00 PM, Administration Building, 5150 220th Ave SE. Then Thursday, January 28 and Thursday, February 11. The district generally meets on 2nd and 4th Thursdays; January 13 is a Wednesday on both its event listing and calendar.
-- Public comment: sign up on arrival; in-person speakers, then virtual; two minutes each; 15 minutes set aside, so not everyone may be heard. Agendas are published 48 hours ahead. Comments and names are public records. The district asks speakers not to raise an issue unique to a particular student or staff member, and not to name students other than their own.
+- Public comment: the general period is for items not listed for possible Board action on the agenda (comments on such an item wait until the Board President calls for them); sign up on arrival; in-person speakers, then virtual; speakers state their name and attendance area or neighborhood school; two minutes each; 15 minutes set aside, so not everyone may be heard. Agendas are published 48 hours ahead. Comments and names are public records. The district asks speakers not to raise an issue unique to a particular student or staff member, and not to name students other than their own.
 - Contact: schoolboard@issaquah.wednet.edu (goes to all directors and the superintendent).
 - The Nov 12 and Dec 10, 2026 meetings have passed. The Nov 12 approved minutes record one public comment on I-638 and none about clubs.[27]
 
@@ -103,6 +103,7 @@ Doyle, 18, a Rutgers sophomore and former vice president of its TPUSA chapter, h
 - A Rutgers spokesperson confirmed the report and said campus police did not open a criminal investigation because the alleged incident was in another state.[15][16]
 - Prince George's County police told NJ.com they had no record of a report and officers were not called; Doyle told NJ.com she had since spoken with Maryland police about filing one.[15] No filing, charge or finding located as of Dec 22.
 - Sources vary on how many men were in the room. Do not state a number.
+- How the video became public: the Arizona Republic reports that Doyle "shared her story with a left-wing group that opposes Turning Point", the Unfuck America Tour (the Republic prints "Un-(expletive) America Tour").[16] Republic reporter Stephanie Murray said on KJZZ: "She released a video of the alleged assault through a progressive political group that bills itself as a counter to Turning Point." She also said other summit photos and videos came from an online drive Doyle had shared with the group.[34] The Republic reports that Doyle said she did not see a video of the alleged assault until October, in the online drive of the man who filmed it, and attributes to a National Ground Game chief of staff that she then contacted the group, which told her to file a police report.[16] If an article mentions the video, say that the group opposes TPUSA.
 
 **TPUSA's statement** (legal representative, unnamed; TMZ Nov 10, also NJ.com and Arizona Republic)[14][15][16]
 
@@ -125,7 +126,10 @@ Doyle, 18, a Rutgers sophomore and former vice president of its TPUSA chapter, h
 
 - **No person has listened.** The article must not mention the clip.
 - The Nov 10 description of the clip (the poster's caption "I know you are all 21!", the machine transcription hearing "over 21", the "general counsel of..." remark) came from material obtained on X. **Unverified and excluded.** See section 7.
-- Non-X outlets render the remark differently: IBTimes Colombia reports "I know everyone is 21!",[35] and a KJZZ guest paraphrased it as "Is everybody here over 21?".[34] Neither is a transcript. Neither shows that any attendee was underage.
+- Non-X outlets render the remark differently and identify the speaker only tentatively. Neither account is a transcript.
+  - IBTimes Colombia writes that in one recording, "according to reports", Carni "appears to enter a room where alcohol was present and tell attendees: 'I know everyone is 21!'" It adds that the footage alone does not establish that any attendee was underage.[35]
+  - On KJZZ, Murray (the author of [16], so not a second independent reporter) said TPUSA's "legal counsel Frank Carone" (as the KJZZ transcript spells it) "appeared to come into one of the hotel rooms and break up some of the drinking at one point, saying, 'Is everybody here over 21?' and confirming that that was the case." She also said "It wasn't clear if all of the people in the room were over 21" and that the left-wing group disputes it, "saying that some people in the video looked they were too young to be 21."[34]
+  - Neither account establishes that any attendee was underage, or that everyone present was 21 or older.
 - A Facebook post by the Unfuck America Tour appeared in search results and may carry the same clip (`facebook.com/61596377853553/videos/1869080244114937/`). It was not opened.
 
 ## 5. What an article can and cannot say on this evidence
@@ -169,7 +173,7 @@ Cannot say:
 
 ## 7. Excluded: rests only on X (unverified)
 
-- The text of Doyle's Oct 23 thread, including "struck me in my face", "utterly violated", that nobody pulled the man off, and that a field representative deleted messages. (Outlets mention that a thread exists.)[18]
+- The text of Doyle's Oct 23 thread, including "struck me in my face", "utterly violated", that nobody pulled the man off, and that a field representative deleted messages. (Outlets mention that a thread exists.)[18] IBTimes Colombia repeats a deletion claim, about a "regional representative", only as what "Reports circulated online say"; that is not independent confirmation, so it stays excluded.[35]
 - Details seen only on the circulated copy of the police report: case number, narrative and run dates, "NOT FOR PUBLIC RELEASE" markings, redacted offense field, a count of six men, its wording on reporting to Maryland, and whether the copy is authentic.
 - The Unfuck America caption on the Carni clip and its framing that he walked in on underage drinkers.
 - The transcription of that clip, including the Club America question, "party's over", "over 21", "under 18", "not from Club America", "back to your rooms" and the "general counsel" self-description.
@@ -235,5 +239,5 @@ Cannot say:
 31. TPUSA Warrior Report, Fall 2026: https://warrior.tpusa.com/fall2026
 32. TPUSA on Alaska: https://tpusa.com/live/alaska-and-tpusa-announce-statewide-club-america-partnership/
 33. AP via PBS on Walters (also dates Kirk's death): https://www.pbs.org/newshour/politics/ryan-walters-resigns-as-oklahomas-top-public-schools-official-to-lead-conservative-educators-group
-34. KJZZ: https://www.kjzz.org/the-show/2026-11-17/ahead-of-americafest-turning-point-usa-faces-questions-about-its-events-and-political-power
+34. KJZZ, interview with Arizona Republic reporter Stephanie Murray: https://www.kjzz.org/the-show/2026-11-17/ahead-of-americafest-turning-point-usa-faces-questions-about-its-events-and-political-power
 35. IBTimes Colombia: https://co.ibtimes.com/tpusa-viral-video-alleged-assault-4076
