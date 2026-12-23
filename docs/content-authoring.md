@@ -82,7 +82,7 @@ carousel:
 The frontmatter `title` renders as the page H1. **Do not use a `#` heading in the body.**
 
 ```markdown
-:Dateline Opening paragraph with the core news fact. Newcastle, WA is the location;
+:Dateline Opening paragraph with the core news fact;
 open with the most important information (2–3 sentences).
 
 ## Section Heading
@@ -108,7 +108,7 @@ the article has deep nested structure.
 **Conventions:**
 
 - **Headings:** H2 (`##`) for main sections, H3 (`###`) for subsections; no H1 in body
-- **Opening:** Name the location (`Newcastle, WA`) and give the core fact in the first 2–3 sentences. Those sentences also say who is affected, why it matters to them, and the one action a reader can take. The full call to action stays at the end. Write for readers who may not be affected: they should see in seconds whether the piece concerns them, and why they may still want to act.
+- **Opening:** Give the core fact in the first 2–3 sentences; `:Dateline` already prints `Newcastle, WA`, so do not type it again. Those sentences also say who is affected, why it matters to them, and the one action a reader can take. The full call to action stays at the end. Write for readers who may not be affected: they should see in seconds whether the piece concerns them, and why they may still want to act.
 - **Bold** (`**text**`): key names, organizations, important terms
 - **Italics** (`*text*`): publication/document/bill titles
 - **Links:** `[Descriptive text](URL)` — always use descriptive link text, not bare URLs, **except** in the `## Sources` list itself, which uses footnote-style bare URLs instead (see below)
