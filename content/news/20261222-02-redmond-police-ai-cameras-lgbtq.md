@@ -1,5 +1,5 @@
 ---
-title: "Redmond Police Bought AI Camera Tools. LGBTQ+ People Deserve Answers."
+title: "Redmond Police Bought AI Camera Tools. Everyone Deserves Answers."
 date: "2026-12-22"
 order: 2
 slug: "redmond-police-ai-cameras-lgbtq"
@@ -8,10 +8,10 @@ image:
   alt: "Two people holding hands, one wearing a rainbow wristband, look up warily at a large security camera on a pole above a sunny downtown crosswalk."
 imageHeader:
   path: "assets/images/news/20261222-02-redmond-police-cameras-header.png"
-  alt: "Redmond bought AI camera search tools without saying which are on, and two council meetings on January 5 are a chance to demand limits that protect LGBTQ+ people."
+  alt: "Redmond bought AI camera search tools without saying which are on, and two council meetings on January 5 are a chance to demand limits that protect everyone, including LGBTQ+ people."
 ---
 
-:Dateline Redmond police run an Axon camera platform that offers AI search tools, and the city's public page does not say which ones are switched on.[^1] If appearance searches are on, LGBTQ+ people who live, work, get care or gather in Redmond could be looked for by how they look. Comment at the Redmond or Newcastle council meeting on January 5 and demand answers in writing.
+:Dateline Redmond police run an Axon camera platform that offers AI search tools, and the city's public page does not say which ones are switched on.[^1] If appearance searches are on, anyone who lives, works, gets care or gathers in Redmond could be looked for by how they look, and that carries added risk for LGBTQ+ people. Comment at the Redmond or Newcastle council meeting on January 5 and demand answers in writing.
 
 ## Redmond bought AI hardware and has not said which tools are on
 
@@ -38,13 +38,13 @@ That memo did not mention AI. But its attached Axon estimate listed two "Elite A
 
 What is documented in use is narrower. The center was deployed on 581 cases in 2025.[^7] The city says staff help patrol officers and detectives, including by helping to "locate and track the movement of suspects, victims, or other relevant subjects."[^1] No record we read says how often AI search has been used, if at all.
 
-## Searches based on appearance put LGBTQ+ people at risk
+## Searches based on appearance put everyone at risk, including LGBTQ+ people
 
 The Portuguese edition of Axon's 2024 Fusus AI product sheet says that once the software detects an object, it can sort it further. The listed traits include clothing color, a hat, a bag and **gender**.[^8] In 2025, police in Lawrence, Kansas, described a Fusus people search with a "gender" option. Sgt. Drew Fennelly said he did not know how the software decided it.[^9]
 
 Axon's current Fusus help page gives only a few examples of search filters, and gender is not among them.[^10] Its 2026 English product card describes attribute-based search and does not mention gender.[^11] We do not know whether Redmond has a gender filter. The help page does describe **Sentry** alerts, which watch camera feeds for a match in real time and can notify police. A user draws an area on a map and adds visual filters such as clothing color.[^10]
 
-If Redmond turns on tools like these, someone at a Pride march or vigil within camera view could be looked for by what they wear. No record we read shows that Redmond has done this.
+If Redmond turns on tools like these, anyone at a rally, vigil or Pride march within camera view could be looked for by what they wear. No record we read shows that Redmond has done this.
 
 The city's page says of the center, "It's not about surveillance; it's about getting the right information to the people making decisions."[^1] A system that helps police track a person's movements and offers searches by appearance is surveillance, whatever its purpose. It needs limits.
 
