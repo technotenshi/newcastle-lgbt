@@ -70,3 +70,10 @@ test('flags em dashes and a short image.alt, not a short teaser', () => {
   assert.match(problems.join(), /image\.alt is 10 characters/);
   assert.match(problems.join(), /em dash/);
 });
+
+test('does not backtrack on a long run of indented blank lines', () => {
+  const text = `---\nimage:\n${'\t\t\n'.repeat(40)}---\n\n:Dateline Text.\n`;
+  const started = Date.now();
+  checkArticle(text);
+  assert.ok(Date.now() - started < 1000);
+});

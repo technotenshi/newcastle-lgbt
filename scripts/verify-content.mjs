@@ -24,7 +24,7 @@ export function checkArticle(text) {
     if (!new RegExp(`^${key}:`, 'm').test(frontmatter)) problems.push(`missing frontmatter field: ${key}`);
   }
 
-  const alt = /^image:\n(?:[ \t]+.*\n)*?[ \t]+alt:[ \t]*"(.*)"/m.exec(frontmatter)?.[1];
+  const alt = /^image:\n(?:[ \t].*\n)*?[ \t]+alt:[ \t]*"(.*)"/m.exec(frontmatter)?.[1];
   if (alt !== undefined && (alt.length < 50 || alt.length > 250)) {
     problems.push(`image.alt is ${alt.length} characters, expected 50 to 250`);
   }
