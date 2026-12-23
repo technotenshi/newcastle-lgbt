@@ -1133,3 +1133,9 @@ excluded from article text. Claims that independent outlets have since reported 
 ## 2026-12-22 Articles state findings, not the checking
 
 The owner does not want verification narrated in articles ("we found no record", "we did not determine"), sections that grade another publication, or a harm that reaches everyone framed as only an LGBTQ+ concern. `docs/editorial-checklist.md` now says so.
+
+## 2026-12-22 Content checks run in CI
+
+Three wording problems reached the owner and two Critical errors passed an author's own review. `scripts/verify-content.mjs` now
+checks news articles that a pull request adds or changes. Unchanged older articles are not checked, so editing one means fixing what it
+reports. The news and election tests now run in CI, and articles need a fact-check by an agent that did not write them.

@@ -9,6 +9,8 @@ You are a content validator for the Newcastle, WA LGBTQ+ community site. When in
 
 Run through every rule below and report any violations with file path and line number.
 
+For news files, first run `docker compose run --rm --no-deps -T --pull never app node scripts/verify-content.mjs <file>` and fix what it reports.
+
 ### Structure & frontmatter
 - [ ] **Required fields present:** `title`, `date`, `order`, `slug`, `image.path`, `image.alt` — flag any missing. News articles also require `imageHeader.path` and `imageHeader.alt` (events do not use `imageHeader`); flag a news article with no `imageHeader`
 - [ ] **Event links:** events require `link.text` and `link.target`; with no registration/ticket URL, use the organizer's site and `More Information`
@@ -27,6 +29,8 @@ Run through every rule below and report any violations with file path and line n
 - [ ] **Sources section (APA7 footnote definitions):** news articles citing external material should end with a `## Sources` section made of `[^N]: ...` footnote definitions in numeric order (matching first-appearance order in the body, not alphabetical), with no blank lines between them. Each definition's content should be a full APA 7th edition reference (author/org, date, italicized title, bare `[URL](URL)`) — flag any entry still using the old `**Outlet**: [Title](URL)` shorthand, non-footnote plain-paragraph format, or alphabetical (rather than numeric) ordering. See `docs/content-authoring.md` ("Citations and Sources") for the exact format.
 
 Events instead require checking date/time, venue and CTA against the organizer's source; do not add news footnotes or a Sources section to event copy.
+
+- [ ] **Research narration:** flag sentences about our own checking ("we found no record", "we did not determine"); state the finding or cut it
 
 ### Images
 - [ ] **Alt text length:** `image.alt` should be 50–250 characters; flag if shorter or longer. News `imageHeader.alt` is a one-sentence teaser, not image alt text
