@@ -1123,3 +1123,9 @@ Every Labeler run since 2026-12-03 ended in `startup_failure`, because GitHub no
 in public repositories. The workflow moves to `pull_request` instead of adding an Actions policy that re-allows the
 blocked event. No pull request here had come from a fork, and a fork's token cannot write labels under `pull_request`, so
 fork PRs are skipped and need labels by hand.
+
+## 2026-12-22 Liberty Club America dossier: drop X-only claims
+
+The owner does not allow X/Twitter as a source, including proxies such as fxtwitter. The November 10 research used
+one, so `docs/research/tpusa-club-america-cls-2026.md` now lists every claim that rests only on X as unverified and
+excluded from article text. Claims that independent outlets have since reported are cited to those outlets.
