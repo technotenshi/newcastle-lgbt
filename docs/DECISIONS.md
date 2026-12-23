@@ -1144,4 +1144,5 @@ reports. The news and election tests now run in CI, and articles need a fact-che
 
 Both said the Ninth Circuit appeal was pending. Each now has one dated update on the December 9 ruling and links the new
 article (#594). The September 6 update also reports the federal government's November 13 appeal of the Oregon judgment, which
-that article treated as a settled win. Dates and slugs are unchanged. The March 19 article keeps its bulleted source list.
+that article treated as a settled win. Dates and slugs are unchanged. The March 19 article keeps its bulleted source list and
+adds two footnotes for the update.
