@@ -1146,3 +1146,9 @@ Both said the Ninth Circuit appeal was pending. Each now has one dated update on
 article (#594). The September 6 update also reports the federal government's November 13 appeal of the Oregon judgment, which
 that article treated as a settled win. Dates and slugs are unchanged. The March 19 article keeps its bulleted source list and
 adds two footnotes for the update.
+
+## 2026-12-23 Event images take either photos or illustrations
+
+The owner says no rule ties a kind of event to photography or illustration. The guides had required graphic design for
+social events, parties and workshops, and a review flagged three verified event photos for it. The authoring guide, image
+generation guide and both image skills now allow either style for events. Civic and political news keeps photography.

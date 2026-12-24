@@ -207,7 +207,7 @@ These are the rules agents follow when generating or saving raster assets for th
 - Never write "overcast"/"cloudy"/"grey skies"/"diffused light" into a prompt; use golden-hour, bright midday, warm morning, or warm indoor lighting instead
 - When the user attaches a reference image, treat it as style, composition, or background guidance unless they explicitly ask for a true edit
 - If a reference image includes signage, logos, branded UI, or readable text, borrow only its visual characteristics and explicitly exclude readable text and logos in the prompt
-- Match the visual style to the content: documentary-style photorealistic images for civic/news coverage, graphic-design or poster-style images for social events
+- Match the visual style to the content: documentary-style photorealistic images for civic/news coverage; event images take either style
 - Plan and verify each image against the [emotional brief and image review](#emotional-brief-and-image-review)
 - Match exact source pixels: `1792x1024` (7:4 landscape) for news feature/header/carousel, composed for 16:9 crops; `1024x768` (4:3) for events. DALL-E 3 has no true 4:3 fixed size; use a generator that supports the event dimensions
 - For phone, tablet, or computer scenes, explicitly prohibit readable screen text and branded UI in the prompt

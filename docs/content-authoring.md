@@ -308,7 +308,7 @@ For best practices, parameters, lighting reference and tool comparison, see [`do
 - **No text in AI images** — generate without any text or logos; add text overlays in Canva or Figma afterward if needed for event graphics.
 - **Avoid relying on accurate flag rendering** — AI misrenders Pride and transgender flags. Describe the flag colors as abstract color references instead (e.g., `light blue, pink, and white color palette`). If accurate flag imagery is essential, source a real photo from [Unsplash](https://unsplash.com) or [Pexels](https://www.pexels.com) rather than generating it with AI.
 - **Inclusive representation** — depict LGBTQ+ community members with diversity in age, race, body type, and gender expression. Avoid stereotypes.
-- **Match the content style** — civic/political articles call for photorealistic documentary photography; social/party events call for graphic-design promotional artwork (see style guide below).
+- **Match the content style** — civic/political articles call for photorealistic documentary photography; events take either style (see style guide below).
 - **No real people** — do not reference specific named individuals or public figures.
 - **Plan and review emotional coverage** — follow the [emotional brief and image review](image-generation-guide.md#emotional-brief-and-image-review) for each slot, including the feature thumbnail and the relationship between paired images.
 
@@ -325,11 +325,7 @@ News source files use 1792x1024 (7:4), composed with safe margins for 16:9 lands
 
 ### Choosing photo-style vs. graphic-design style
 
-| Content type | Use this style |
-|---|---|
-| Civic events, council news, protests, outdoor activities, commemorations | **Photorealistic photography** |
-| Social events, game nights, parties, workshops | **Graphic design / promotional poster** |
-| Pride celebrations, festivals | Either — match what the article describes |
+Event images take either style. Civic and political news coverage uses **photorealistic photography**.
 
 ---
 
