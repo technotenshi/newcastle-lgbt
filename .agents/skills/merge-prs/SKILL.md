@@ -104,6 +104,9 @@ Build a validation table:
 
 ### 3a — Detect Superseded PRs
 
+First compare each PR's target version with `origin/main`'s `package.json` and `yarn.lock`, and skip
+any PR whose target is already there. A stale PR conflicts, and a started merge cannot be aborted.
+
 Use titles only to find potentially overlapping PRs, then read each actual diff and intended
 change before deciding supersession. A manifest minimum, a transitive cleanup and a scoped
 resolution can be complementary even when all name the same package.
@@ -232,6 +235,10 @@ A `resolutions` entry that forces a dependency across a major version needs a te
 parent's real call path (for example, parse Markdown containing HTML blocks when overriding a
 parser). A passing install, lint and build do not exercise it. Prefer updating the parent to a
 release that requests the fixed version.
+
+Also check every bumped package for split copies, even after clean merges (`yarn why <pkg>`). A Renovate
+lockfile can move only the root's copy and leave Nuxt on the old one; two Vue copies break the
+render tests. Use `yarn dedupe <pkg>...`, which reuses versions already in the lockfile.
 
 Then re-run `yarn install` once more to confirm `yarn.lock` is stable (no further changes), and
 commit the result as its own fixup commit — don't fold it silently into an unrelated merge commit.
