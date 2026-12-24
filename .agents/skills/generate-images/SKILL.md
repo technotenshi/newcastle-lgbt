@@ -19,7 +19,7 @@ command -v codex && codex login status
 2. **Classify supplied images**: inspect their visible contents. Treat flyers/design references as source/style guidance; honor an explicitly supplied real photo or requested edit instead of replacing it with generated art. Preserve credits and skip generation for filled real-photo slots; follow the authoring guide's Working with provided images section.
 3. **Identify image slots** from frontmatter: `image` (always), `imageHeader` (news, required), `carousel` (news only, multiple).
 4. **Determine style and aspect ratio per slot**, same rules as `/image-prompt`:
-   - Civic/political/outdoor/commemorative → photorealistic documentary; social events/parties/workshops → graphic-design/poster
+   - Civic/political news → photorealistic documentary; events → either photorealistic or graphic-design/poster
    - `image` (news), `imageHeader`, `carousel` → exactly `1792x1024` landscape source (7:4), composed safely for 16:9 display crops
    - `image` (events) → 4:3 landscape, exactly `1024x768`
 5. **Build one fully-specified generation prompt per slot**, applying every rule below, then run it through Codex.
