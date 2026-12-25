@@ -1,0 +1,381 @@
+NEWCASTLE SOFTWARE LICENSE 1.0
+(Hippocratic License 3.0 core terms, Mass Surveillance module and No Anthropic Exclusion 1.0)
+Identifier: LicenseRef-HL3-NoAnthropic-1.0
+
+This is a modified, custom license. It is NOT the Hippocratic License, it is not
+endorsed by the Organization for Ethical Source, and it is not an OSI approved
+open source license. It is a source available, ethical source license.
+
+PART 1. HOW THIS LICENSE FITS TOGETHER
+
+1.1 This license is the whole of this document: Part 1, the terms in Part 2 and
+the provision in Part 3. Wherever Part 2 says "License", "this License" or
+"Entire License", it means this whole document.
+
+1.2 Every grant and permission in Part 2, including sections 2 and 5.3, is
+limited by Part 3. Part 3 controls in any conflict. An Excluded Party receives
+no right from Part 2, whatever section 1.3 or 5.3 of Part 2 says about who is a
+Licensee.
+
+1.3 A Licensee must meet both the ethical standards and other conditions of
+Part 2 and the conditions of Part 3. Termination and cure for a breach of Part 3
+follow section 7 of Part 3. All other termination follows Part 2. Where one act
+breaches both, such as a missing notice, each rule applies, and curing under one
+does not restore rights that ended under the other.
+
+1.4 If a part of Part 1 or Part 3 cannot be enforced, section 9 of Part 3
+applies. Section 8.3 of Part 2 does not void the whole license because of it.
+
+1.5 Keep this whole document with every copy of the software, together with the
+copyright notice "Copyright (c) Newcastle LGBTQ Voice" and any notices in the
+files you distribute.
+
+1.6 Part 2 is the Hippocratic License, Version 3.0, with its Mass Surveillance
+module (HL3-SV), reproduced without changes from
+https://firstdonoharm.dev/version/3/0/sv.md. That text is
+by the Organization for Ethical Source and contributors, published in its
+repository under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). The change made here is the
+addition of Parts 1 and 3 around it. No other optional module is included.
+
+PART 2. HIPPOCRATIC LICENSE 3.0 HL3-SV TEXT (UNCHANGED)
+
+===== BEGIN Hippocratic License 3.0 (HL3-SV) =====
+**HIPPOCRATIC LICENSE**
+
+**Version 3.0, October 2021**
+
+<https://firstdonoharm.dev/version/3/0/sv.md>
+
+**TERMS AND CONDITIONS**
+
+TERMS AND CONDITIONS FOR USE, COPY, MODIFICATION, PREPARATION OF DERIVATIVE WORK, REPRODUCTION, AND DISTRIBUTION:
+
+**[1.](#1) DEFINITIONS:**
+
+_This section defines certain terms used throughout this license agreement._
+
+[1.1.](#1.1) “License” means the terms and conditions, as stated herein, for use, copy, modification, preparation of derivative work, reproduction, and distribution of Software (as defined below).
+
+[1.2.](#1.2) “Licensor” means the copyright and/or patent owner or entity authorized by the copyright and/or patent owner that is granting the License.
+
+[1.3.](#1.3) “Licensee” means the individual or entity exercising permissions granted by this License, including the use, copy, modification, preparation of derivative work, reproduction, and distribution of Software (as defined below).
+
+[1.4.](#1.4) “Software” means any copyrighted work, including but not limited to software code, authored by Licensor and made available under this License.
+
+[1.5.](#1.5) “Supply Chain” means the sequence of processes involved in the production and/or distribution of a commodity, good, or service offered by the Licensee.
+
+[1.6.](#1.6) “Supply Chain Impacted Party” or “Supply Chain Impacted Parties” means any person(s) directly impacted by any of Licensee’s Supply Chain, including the practices of all persons or entities within the Supply Chain prior to a good or service reaching the Licensee.
+
+[1.7.](#1.7) “Duty of Care” is defined by its use in tort law, delict law, and/or similar bodies of law closely related to tort and/or delict law, including without limitation, a requirement to act with the watchfulness, attention, caution, and prudence that a reasonable person in the same or similar circumstances would use towards any Supply Chain Impacted Party.
+
+[1.8.](#1.8) “Worker” is defined to include any and all permanent, temporary, and agency workers, as well as piece-rate, salaried, hourly paid, legal young (minors), part-time, night, and migrant workers.
+
+**[2.](#2) INTELLECTUAL PROPERTY GRANTS:**
+
+_This section identifies intellectual property rights granted to a Licensee_.
+
+[2.1.](#2.1) _Grant of Copyright License_: Subject to the terms and conditions of this License, Licensor hereby grants to Licensee a worldwide, non-exclusive, no-charge, royalty-free copyright license to use, copy, modify, prepare derivative work, reproduce, or distribute the Software, Licensor authored modified software, or other work derived from the Software.
+
+[2.2.](#2.2) _Grant of Patent License_: Subject to the terms and conditions of this License, Licensor hereby grants Licensee a worldwide, non-exclusive, no-charge, royalty-free patent license to make, have made, use, offer to sell, sell, import, and otherwise transfer Software.
+
+**[3.](#3) ETHICAL STANDARDS:**
+
+_This section lists conditions the Licensee must comply with in order to have rights under this License._
+
+The rights granted to the Licensee by this License are expressly made subject to the Licensee’s ongoing compliance with the following conditions:
+
+* [3.1.](#3.1) The Licensee SHALL NOT, whether directly or indirectly, through agents or assigns:
+
+  * [3.1.1.](#3.1.1) Infringe upon any person’s right to life or security of person, engage in extrajudicial killings, or commit murder, without lawful cause (See Article 3, _United Nations Universal Declaration of Human Rights_; Article 6, _International Covenant on Civil and Political Rights_)
+  * [3.1.2.](#3.1.2) Hold any person in slavery, servitude, or forced labor (See Article 4, _United Nations Universal Declaration of Human Rights_; Article 8, _International Covenant on Civil and Political Rights_);
+  * [3.1.3.](#3.1.3) Contribute to the institution of slavery, slave trading, forced labor, or unlawful child labor (See Article 4, _United Nations Universal Declaration of Human Rights_; Article 8, _International Covenant on Civil and Political Rights_);
+  * [3.1.4.](#3.1.4) Torture or subject any person to cruel, inhumane, or degrading treatment or punishment (See Article 5, _United Nations Universal Declaration of Human Rights_; Article 7, _International Covenant on Civil and Political Rights_);
+  * [3.1.5.](#3.1.5) Discriminate on the basis of sex, gender, sexual orientation, race, ethnicity, nationality, religion, caste, age, medical disability or impairment, and/or any other like circumstances (See Article 7, _United Nations Universal Declaration of Human Rights_; Article 2, _International Covenant on Economic, Social and Cultural Rights_; Article 26, _International Covenant on Civil and Political Rights_);
+  * [3.1.6.](#3.1.6) Prevent any person from exercising his/her/their right to seek an effective remedy by a competent court or national tribunal (including domestic judicial systems, international courts, arbitration bodies, and other adjudicating bodies) for actions violating the fundamental rights granted to him/her/them by applicable constitutions, applicable laws, or by this License (See Article 8, _United Nations Universal Declaration of Human Rights_; Articles 9 and 14, _International Covenant on Civil and Political Rights_);
+  * [3.1.7.](#3.1.7) Subject any person to arbitrary arrest, detention, or exile (See Article 9, _United Nations Universal Declaration of Human Rights_; Article 9, _International Covenant on Civil and Political Rights_);
+  * [3.1.8.](#3.1.8) Subject any person to arbitrary interference with a person’s privacy, family, home, or correspondence without the express written consent of the person (See Article 12, _United Nations Universal Declaration of Human Rights_; Article 17, _International Covenant on Civil and Political Rights_);
+  * [3.1.9.](#3.1.9) Arbitrarily deprive any person of his/her/their property (See Article 17, _United Nations Universal Declaration of Human Rights_);
+  * [3.1.10.](#3.1.10) Forcibly remove indigenous peoples from their lands or territories or take any action with the aim or effect of dispossessing indigenous peoples from their lands, territories, or resources, including without limitation the intellectual property or traditional knowledge of indigenous peoples, without the free, prior, and informed consent of indigenous peoples concerned (See Articles 8 and 10, _United Nations Declaration on the Rights of Indigenous Peoples_);
+  * [3.1.11.](#3.1.11) _Mass Surveillance_: Be a government agency or multinational corporation, or a representative, agent, affiliate, successor, attorney, or assign of a government or multinational corporation, which participates in mass surveillance programs;
+  * [3.1.12.](#3.1.12) Interfere with Workers’ free exercise of the right to organize and associate (See Article 20, United Nations Universal Declaration of Human Rights; C087 - Freedom of Association and Protection of the Right to Organise Convention, 1948 (No. 87), International Labour Organization; Article 8, International Covenant on Economic, Social and Cultural Rights); and
+  * [3.1.13.](#3.1.13) Harm the environment in a manner inconsistent with local, state, national, or international law.
+* [3.2.](#3.2) The Licensee SHALL:
+
+  * [3.2.1.](#3.2.1) Provide equal pay for equal work where the performance of such work requires equal skill, effort, and responsibility, and which are performed under similar working conditions, except where such payment is made pursuant to:
+
+    * [3.2.1.1.](#3.2.1.1) A seniority system;
+    * [3.2.1.2.](#3.2.1.2) A merit system;
+    * [3.2.1.3.](#3.2.1.3) A system which measures earnings by quantity or quality of production; or
+    * [3.2.1.4.](#3.2.1.4) A differential based on any other factor other than sex, gender, sexual orientation, race, ethnicity, nationality, religion, caste, age, medical disability or impairment, and/or any other like circumstances (See 29 U.S.C.A. § 206(d)(1); Article 23, _United Nations Universal Declaration of Human Rights_; Article 7, _International Covenant on Economic, Social and Cultural Rights_; Article 26, _International Covenant on Civil and Political Rights_); and
+  * [3.2.2.](#3.2.2) Allow for reasonable limitation of working hours and periodic holidays with pay (See Article 24, _United Nations Universal Declaration of Human Rights_; Article 7, _International Covenant on Economic, Social and Cultural Rights_).
+
+**[4.](#4) SUPPLY CHAIN IMPACTED PARTIES:**
+
+_This section identifies additional individuals or entities that a Licensee could harm as a result of violating the Ethical Standards section, the condition that the Licensee must voluntarily accept a Duty of Care for those individuals or entities, and the right to a private right of action that those individuals or entities possess as a result of violations of the Ethical Standards section._
+
+[4.1.](#4.1) In addition to the above Ethical Standards, Licensee voluntarily accepts a Duty of Care for Supply Chain Impacted Parties of this License, including individuals and communities impacted by violations of the Ethical Standards. The Duty of Care is breached when a provision within the Ethical Standards section is violated by a Licensee, one of its successors or assigns, or by an individual or entity that exists within the Supply Chain prior to a good or service reaching the Licensee.
+
+[4.2.](#4.2) Breaches of the Duty of Care, as stated within this section, shall create a private right of action, allowing any Supply Chain Impacted Party harmed by the Licensee to take legal action against the Licensee in accordance with applicable negligence laws, whether they be in tort law, delict law, and/or similar bodies of law closely related to tort and/or delict law, regardless if Licensee is directly responsible for the harms suffered by a Supply Chain Impacted Party. Nothing in this section shall be interpreted to include acts committed by individuals outside of the scope of his/her/their employment.
+
+[5.](#5) **NOTICE:** _This section explains when a Licensee must notify others of the License._
+
+[5.1.](#5.1) _Distribution of Notice_: Licensee must ensure that everyone who receives a copy of or uses any part of Software from Licensee, with or without changes, also receives the License and the copyright notice included with Software (and if included by the Licensor, patent, trademark, and attribution notice). Licensee must ensure that License is prominently displayed so that any individual or entity seeking to download, copy, use, or otherwise receive any part of Software from Licensee is notified of this License and its terms and conditions. Licensee must cause any modified versions of the Software to carry prominent notices stating that Licensee changed the Software.
+
+[5.2.](#5.2) _Modified Software_: Licensee is free to create modifications of the Software and distribute only the modified portion created by Licensee, however, any derivative work stemming from the Software or its code must be distributed pursuant to this License, including this Notice provision.
+
+[5.3.](#5.3) _Recipients as Licensees_: Any individual or entity that uses, copies, modifies, reproduces, distributes, or prepares derivative work based upon the Software, all or part of the Software’s code, or a derivative work developed by using the Software, including a portion of its code, is a Licensee as defined above and is subject to the terms and conditions of this License.
+
+**[6.](#6) REPRESENTATIONS AND WARRANTIES:**
+
+[6.1.](#6.1) _Disclaimer of Warranty_: TO THE FULL EXTENT ALLOWED BY LAW, THIS SOFTWARE COMES “AS IS,” WITHOUT ANY WARRANTY, EXPRESS OR IMPLIED, AND LICENSOR SHALL NOT BE LIABLE TO ANY PERSON OR ENTITY FOR ANY DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THIS LICENSE, UNDER ANY LEGAL CLAIM.
+
+[6.2.](#6.2) _Limitation of Liability_: LICENSEE SHALL HOLD LICENSOR HARMLESS AGAINST ANY AND ALL CLAIMS, DEBTS, DUES, LIABILITIES, LIENS, CAUSES OF ACTION, DEMANDS, OBLIGATIONS, DISPUTES, DAMAGES, LOSSES, EXPENSES, ATTORNEYS’ FEES, COSTS, LIABILITIES, AND ALL OTHER CLAIMS OF EVERY KIND AND NATURE WHATSOEVER, WHETHER KNOWN OR UNKNOWN, ANTICIPATED OR UNANTICIPATED, FORESEEN OR UNFORESEEN, ACCRUED OR UNACCRUED, DISCLOSED OR UNDISCLOSED, ARISING OUT OF OR RELATING TO LICENSEE’S USE OF THE SOFTWARE. NOTHING IN THIS SECTION SHOULD BE INTERPRETED TO REQUIRE LICENSEE TO INDEMNIFY LICENSOR, NOR REQUIRE LICENSOR TO INDEMNIFY LICENSEE.
+
+**[7.](#7) TERMINATION**
+
+[7.1.](#7.1) _Violations of Ethical Standards or Breaching Duty of Care_: If Licensee violates the Ethical Standards section or Licensee, or any other person or entity within the Supply Chain prior to a good or service reaching the Licensee, breaches its Duty of Care to Supply Chain Impacted Parties, Licensee must remedy the violation or harm caused by Licensee within 30 days of being notified of the violation or harm. If Licensee fails to remedy the violation or harm within 30 days, all rights in the Software granted to Licensee by License will be null and void as between Licensor and Licensee.
+
+[7.2.](#7.2) _Failure of Notice_: If any person or entity notifies Licensee in writing that Licensee has not complied with the Notice section of this License, Licensee can keep this License by taking all practical steps to comply within 30 days after the notice of noncompliance. If Licensee does not do so, Licensee’s License (and all rights licensed hereunder) will end immediately.
+
+[7.3.](#7.3) _Judicial Findings_: In the event Licensee is found by a civil, criminal, administrative, or other court of competent jurisdiction, or some other adjudicating body with legal authority, to have committed actions which are in violation of the Ethical Standards or Supply Chain Impacted Party sections of this License, all rights granted to Licensee by this License will terminate immediately.
+
+[7.4.](#7.4) _Patent Litigation_: If Licensee institutes patent litigation against any entity (including a cross-claim or counterclaim in a suit) alleging that the Software, all or part of the Software’s code, or a derivative work developed using the Software, including a portion of its code, constitutes direct or contributory patent infringement, then any patent license, along with all other rights, granted to Licensee under this License will terminate as of the date such litigation is filed.
+
+[7.5.](#7.5) _Additional Remedies_: Termination of the License by failing to remedy harms in no way prevents Licensor or Supply Chain Impacted Party from seeking appropriate remedies at law or in equity.
+
+**[8.](#8) MISCELLANEOUS:**
+
+[8.1.](#8.1) _Conditions_: Sections 3, 4.1, 5.1, 5.2, 7.1, 7.2, 7.3, and 7.4 are conditions of the rights granted to Licensee in the License.
+
+[8.2.](#8.2) _Equitable Relief_: Licensor and any Supply Chain Impacted Party shall be entitled to equitable relief, including injunctive relief or specific performance of the terms hereof, in addition to any other remedy to which they are entitled at law or in equity.
+
+[8.3.](#8.3) _Severability_: If any term or provision of this License is determined to be invalid, illegal, or unenforceable by a court of competent jurisdiction, any such determination of invalidity, illegality, or unenforceability shall not affect any other term or provision of this License or invalidate or render unenforceable such term or provision in any other jurisdiction. If the determination of invalidity, illegality, or unenforceability by a court of competent jurisdiction pertains to the terms or provisions contained in the Ethical Standards section of this License, all rights in the Software granted to Licensee shall be deemed null and void as between Licensor and Licensee.
+
+[8.4.](#8.4) _Section Titles_: Section titles are solely written for organizational purposes and should not be used to interpret the language within each section.
+
+[8.5.](#8.5) _Citations_: Citations are solely written to provide context for the source of the provisions in the Ethical Standards.
+
+[8.6.](#8.6) _Section Summaries_: Some sections have a brief _italicized description_ which is provided for the sole purpose of briefly describing the section and should not be used to interpret the terms of the License.
+
+[8.7.](#8.7) _Entire License_: This is the entire License between the Licensor and Licensee with respect to the claims released herein and that the consideration stated herein is the only consideration or compensation to be paid or exchanged between them for this License. This License cannot be modified or amended except in a writing signed by Licensor and Licensee.
+
+[8.8.](#8.8) _Successors and Assigns_: This License shall be binding upon and inure to the benefit of the Licensor’s and Licensee’s respective heirs, successors, and assigns.
+===== END Hippocratic License 3.0 (HL3-SV) =====
+
+PART 3. NO ANTHROPIC EXCLUSION
+
+===== BEGIN LicenseRef-NoAnthropic-1.0 =====
+NO ANTHROPIC EXCLUSION 1.0
+Identifier: LicenseRef-NoAnthropic-1.0
+
+This provision limits a license grant. It grants nothing by itself. It applies
+only where a license or notice expressly incorporates it, and only to the
+material that license covers. It was drafted for Newcastle LGBTQ Voice. It is
+not a Creative Commons, Hippocratic or OSI-approved license.
+
+In this provision, "Covered License" means the license that incorporates it,
+"Licensor" means the person granting that license, and "You" means a person
+exercising rights under it.
+
+1. Definitions
+
+1.1 "Anthropic" means Anthropic, PBC and its successors and assigns.
+
+1.2 "Control" means the direct or indirect power to direct the management or
+policies of an entity, whether through voting securities, contract or otherwise.
+Ownership of more than half of the voting interests of an entity is Control.
+
+1.3 "Affiliate" means an entity that directly or indirectly Controls, is
+Controlled by, or is under common Control with Anthropic. This includes every
+subsidiary of Anthropic.
+
+1.4 "Excluded Entity" means Anthropic and each Affiliate. An independent entity
+is not an Excluded Entity only because it invests in Anthropic without Control,
+supplies or hosts services for Anthropic, or buys, resells or hosts Anthropic
+products.
+
+1.5 "Acting for an Excluded Entity" means doing something on behalf of, or at
+the direction of, an Excluded Entity, whether as an officer, director, employee,
+contractor, agent or intermediary. A person acts for an Excluded Entity only to
+the extent of that conduct. Buying or using an Anthropic product for your own
+purposes does not by itself mean You are Acting for an Excluded Entity.
+
+1.6 "Excluded System" means any automated system, crawler, scraper, product,
+service, research system or model operated or controlled by an Excluded Entity
+for its benefit. Examples, which are not a complete list, are Claude, Claude
+Code, ClaudeBot, Claude-SearchBot, Claude-User, Claude-Agent, their successors,
+internal research models, and training and evaluation infrastructure.
+
+1.7 "Excluded Party" means each Excluded Entity; each person Acting for an
+Excluded Entity, to the extent of that conduct; and each Excluded System,
+whose acts are attributed to the Excluded Entity that operates or controls it.
+
+1.8 "Covered Material" means the material protected by copyright or similar
+rights that is licensed under the Covered License, including protected portions
+of it that appear in derivative works. It can include source code,
+documentation, articles, editorial content, research, educational materials,
+datasets, benchmarks, prompts, configuration files and original visual
+materials. It does not include facts, ideas, public domain material, third
+party material, or anything else the Licensor has no right to license.
+
+2. Limit on the grant
+
+No license, permission or other right under the Covered License is granted to
+any Excluded Party, for any purpose. Any use by an Excluded Party that needs
+the Licensor's permission requires a separate written permission from the
+Licensor. Section 5 is the only exception.
+
+Rights under the Covered License are granted only while the recipient is not an
+Excluded Party. A recipient that becomes an Excluded Party, for example by
+becoming an Affiliate, loses from that time the rights it received under the
+Covered License, subject to section 5. Acts done before then, and grants made
+under other licenses, are not affected.
+
+3. Reservation of rights
+
+To the maximum extent permitted by applicable law, all rights are reserved
+against Excluded Parties, including as to:
+
+(a) access and use that require the rights holder's authorization;
+(b) copying and reproduction;
+(c) automated crawling and scraping;
+(d) indexing;
+(e) data collection and ingestion;
+(f) text and data mining;
+(g) dataset construction;
+(h) model pretraining;
+(i) model training;
+(j) post-training;
+(k) fine-tuning;
+(l) reinforcement learning;
+(m) model distillation;
+(n) model evaluation;
+(o) benchmarking;
+(p) synthetic data generation;
+(q) algorithmic research;
+(r) safety and alignment research;
+(s) internal research;
+(t) commercial product development;
+(u) modification;
+(v) redistribution;
+(w) incorporation into derivative materials; and
+(x) indirect acquisition through intermediaries.
+
+4. Text and data mining reservation
+
+The rights holder expressly reserves the right to make reproductions and
+extractions of Covered Material for text and data mining by or for any Excluded
+Party, within the meaning of Article 4(3) of Directive (EU) 2019/790 and any
+equivalent law elsewhere. This reservation does not claim that rights created by
+European Union law exist in other places. It does not override Article 3 of that
+Directive or any other exception that applies by law.
+
+5. Independent users
+
+5.1 An "Independent User" is a person who is not an Excluded Party and who uses
+an Excluded System, including Claude or Claude Code, for that person's own
+legitimate purposes under the Covered License.
+
+5.2 Despite sections 2, 3 and 8(h), and despite any term of the Covered License
+about who may receive the material or an adaptation of it, an Independent User
+may provide Covered Material, including a private adaptation, to an Excluded
+System, or direct it to retrieve particular Covered Material. The Excluded Entity
+may process that material only as strictly necessary to provide the service the
+Independent User requested. Providing it in this way is not redistribution, does
+not make the Excluded Entity a licensee and needs no license notice to be passed
+to it. Processing within those limits is "Incidental
+Processing" and covers reproduction, transmission, temporary storage, running a
+model to produce output for that user, and keeping the material only as long as
+needed to provide that service to that user or as required by law.
+
+5.3 Incidental Processing does not include, and this exception does not permit:
+keeping material longer than section 5.2 allows; training, pretraining,
+post-training, fine-tuning, reinforcement learning or distillation of any model;
+independent evaluation or benchmarking; creating datasets or synthetic data;
+internal, algorithmic, safety or alignment research; using the material to
+develop or improve a product or service, beyond providing the requested service
+to that user; or any other use for an Excluded Entity's own purposes.
+
+5.4 An Independent User must not knowingly choose a setting, program or
+submission that offers Covered Material for any use listed in section 5.3, such
+as opting in to model training or attaching Covered Material to feedback.
+
+5.5 If an Excluded Entity does more than section 5.2 permits without the
+Independent User's knowing participation, the Independent User has not breached
+this provision and keeps the rights under the Covered License. The Excluded
+Entity receives no right from that conduct.
+
+5.6 This exception is about copyright permission. It does not require any
+website, server or repository to accept requests from an Excluded System, and it
+does not permit an Excluded Entity to collect material for its own purposes.
+
+6. Passing material on
+
+6.1 When You redistribute Covered Material or a derivative work that contains
+protected portions of it, You must keep this provision applying to those
+portions and include it in full. Where the Covered License allows a link to its
+full text instead, a link to a copy of that version, which contains this
+provision, is enough.
+
+6.2 You must not knowingly sublicense, transfer, sell or otherwise provide
+Covered Material to an Excluded Party, directly or through an intermediary, for
+a use listed in section 3, except as section 5 allows.
+
+6.3 Sections 6.1 and 6.2 apply to a dataset, benchmark or set of model weights
+only where, and to the extent that, it contains Covered Material or is a
+derivative work of it under applicable law, or where the law otherwise lets this
+condition bind You. This provision does not presume that any dataset, weights or
+machine output is a derivative work.
+
+6.4 Publishing Covered Material in a public repository or on a public website
+does not by itself breach this provision, even though an Excluded Party may be
+able to reach it.
+
+6.5 This provision takes no rights away from a recipient who complies with it.
+
+7. Termination and cure
+
+7.1 Your rights under the Covered License terminate automatically if You
+materially breach this provision.
+
+7.2 If Your breach was unintentional and You are not an Excluded Party, Your
+rights are reinstated, effective from the date they terminated, if You cure the
+breach within 30 days after written notice of it. Curing includes stopping the
+breach and taking reasonable steps to recover or have deleted any material You
+provided in breach.
+
+7.3 An Excluded Party has no rights to terminate and no right to cure. Curing a
+breach of this provision does not restore rights that ended for another reason.
+
+7.4 Termination of Your rights does not end the rights of recipients who got
+Covered Material from You and comply with the Covered License. Sections 3, 4, 6
+and 8 to 10 survive termination.
+
+8. Limits
+
+This provision does not:
+
+(a) revoke or narrow any license already granted that cannot be revoked,
+including any grant made for an earlier version of the same material;
+(b) override the license of third party material;
+(c) restrict public domain material;
+(d) override fair use, fair dealing, a mandatory statutory exception or any
+other activity the law protects;
+(e) claim any right the Licensor does not hold;
+(f) exclude any AI provider other than the Excluded Entities;
+(g) prohibit AI assisted development by people who are not Excluded Parties; or
+(h) give any person rights beyond those the Covered License gives.
+
+9. Severability and reservation
+
+If a part of this provision cannot be enforced, it is limited or removed only as
+far as necessary, and the rest remains in effect. No such change gives an
+Excluded Party any right. Rights not expressly granted are reserved to the
+maximum extent permitted by law.
+
+10. Priority
+
+If this provision conflicts with any other term of the Covered License, this
+provision controls.
+===== END LicenseRef-NoAnthropic-1.0 =====

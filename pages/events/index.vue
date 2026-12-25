@@ -83,6 +83,12 @@
         </div>
       </div>
     </section>
+
+    <p class="container text-center text-muted display-7 py-3 mb-0">
+      Event descriptions written by this project may be reused with credit and shared alike. Images and
+      organizers’ material are not included, and Anthropic is excluded.
+      <NuxtLink to="/licensing">Read the licensing terms</NuxtLink>.
+    </p>
   </div>
 </template>
 

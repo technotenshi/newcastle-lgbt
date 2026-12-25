@@ -1,0 +1,308 @@
+NEWCASTLE EDITORIAL LICENSE 1.0
+Identifier: LicenseRef-Editorial-NoAnthropic-1.0
+
+This is an independent custom license that requires attribution, allows
+noncommercial use only and does not allow sharing adaptations. It is NOT a
+Creative Commons license. It is not an open source license. It includes No
+Anthropic Exclusion 1.0 (Part 2), which controls in any conflict.
+
+PART 1. LICENSE TERMS
+
+1. Definitions
+
+"Work" means the material the Licensor has marked or listed as licensed under
+this license. "Licensor" means Newcastle LGBTQ Voice or the person who holds the
+rights and applies this license. "You" means a person exercising rights under
+it. "Share" means to reproduce, distribute, display, perform or otherwise make
+available to others. "Adaptation" means a work translated, altered, abridged,
+remixed or otherwise built on the Work in a way that needs permission under
+copyright or similar rights. "NonCommercial" means not primarily intended for or
+directed toward commercial advantage or monetary compensation. Republication by
+a business or other for-profit organization in its own publications, products,
+websites or channels is not NonCommercial.
+
+2. What You may do
+
+Subject to this license, the Licensor grants You a worldwide, royalty free,
+non exclusive, non sublicensable license, irrevocable while You comply, to:
+
+(a) reproduce and Share the Work, whole and unmodified in its content, for
+NonCommercial purposes only;
+(b) make format changes that are technically needed to do so and do not change
+the content; and
+(c) make Adaptations for Your own private, NonCommercial use, without Sharing
+them.
+
+Each recipient receives this same license from the Licensor.
+
+3. What needs separate permission
+
+You need written permission from the Licensor to use the Work commercially or to
+Share an Adaptation, including a translation, an edited or abridged version, or
+a remix.
+
+4. Attribution and notices
+
+When You Share the Work You must, in a manner reasonable for the medium:
+
+(a) credit "Newcastle LGBTQ Voice" and any named author;
+(b) give the title and a link to the original where one exists;
+(c) keep the copyright notice and the notices about warranties;
+(d) name this license and include its full text, including Part 2, or a link to
+a copy of this version of it; and
+(e) not suggest that the Licensor endorses You or Your use.
+
+If the Licensor asks You to remove the credit, do so to the extent practical.
+
+As a request and not a condition: if we publish a correction to the Work, please
+update or link your copy.
+
+5. Material not covered
+
+This license does not cover quotations and other material belonging to other
+people, images unless expressly marked as covered, names, logos, trademarks, or
+privacy and publicity rights. It does not limit anything the law lets You do
+without permission, including quotation and fair use. To the extent allowed, the
+Licensor will not use moral rights to block a use this license permits.
+
+6. No added restrictions
+
+You may not add terms or technical measures that stop recipients from exercising
+the rights this license gives them.
+
+7. Termination and cure
+
+Your rights terminate automatically if You materially breach this license. For
+an unintentional breach by a person who is not an Excluded Party, they are
+reinstated, effective from the date of termination, if You cure the breach
+within 30 days after written notice. Recipients who comply keep their rights.
+
+8. Disclaimer of warranties and limit of liability
+
+To the extent the law allows, the material is provided as is, without any
+warranty, express or implied, including warranties of title, merchantability,
+fitness for a purpose, non-infringement and accuracy. To the extent the law
+allows, the Licensor is not liable for any damages or other liability arising
+from the material or its use.
+
+9. Severability
+
+If a term cannot be enforced, it is limited only as far as necessary and the
+rest remains in effect. Rights not expressly granted are reserved.
+
+PART 2. NO ANTHROPIC EXCLUSION
+
+===== BEGIN LicenseRef-NoAnthropic-1.0 =====
+NO ANTHROPIC EXCLUSION 1.0
+Identifier: LicenseRef-NoAnthropic-1.0
+
+This provision limits a license grant. It grants nothing by itself. It applies
+only where a license or notice expressly incorporates it, and only to the
+material that license covers. It was drafted for Newcastle LGBTQ Voice. It is
+not a Creative Commons, Hippocratic or OSI-approved license.
+
+In this provision, "Covered License" means the license that incorporates it,
+"Licensor" means the person granting that license, and "You" means a person
+exercising rights under it.
+
+1. Definitions
+
+1.1 "Anthropic" means Anthropic, PBC and its successors and assigns.
+
+1.2 "Control" means the direct or indirect power to direct the management or
+policies of an entity, whether through voting securities, contract or otherwise.
+Ownership of more than half of the voting interests of an entity is Control.
+
+1.3 "Affiliate" means an entity that directly or indirectly Controls, is
+Controlled by, or is under common Control with Anthropic. This includes every
+subsidiary of Anthropic.
+
+1.4 "Excluded Entity" means Anthropic and each Affiliate. An independent entity
+is not an Excluded Entity only because it invests in Anthropic without Control,
+supplies or hosts services for Anthropic, or buys, resells or hosts Anthropic
+products.
+
+1.5 "Acting for an Excluded Entity" means doing something on behalf of, or at
+the direction of, an Excluded Entity, whether as an officer, director, employee,
+contractor, agent or intermediary. A person acts for an Excluded Entity only to
+the extent of that conduct. Buying or using an Anthropic product for your own
+purposes does not by itself mean You are Acting for an Excluded Entity.
+
+1.6 "Excluded System" means any automated system, crawler, scraper, product,
+service, research system or model operated or controlled by an Excluded Entity
+for its benefit. Examples, which are not a complete list, are Claude, Claude
+Code, ClaudeBot, Claude-SearchBot, Claude-User, Claude-Agent, their successors,
+internal research models, and training and evaluation infrastructure.
+
+1.7 "Excluded Party" means each Excluded Entity; each person Acting for an
+Excluded Entity, to the extent of that conduct; and each Excluded System,
+whose acts are attributed to the Excluded Entity that operates or controls it.
+
+1.8 "Covered Material" means the material protected by copyright or similar
+rights that is licensed under the Covered License, including protected portions
+of it that appear in derivative works. It can include source code,
+documentation, articles, editorial content, research, educational materials,
+datasets, benchmarks, prompts, configuration files and original visual
+materials. It does not include facts, ideas, public domain material, third
+party material, or anything else the Licensor has no right to license.
+
+2. Limit on the grant
+
+No license, permission or other right under the Covered License is granted to
+any Excluded Party, for any purpose. Any use by an Excluded Party that needs
+the Licensor's permission requires a separate written permission from the
+Licensor. Section 5 is the only exception.
+
+Rights under the Covered License are granted only while the recipient is not an
+Excluded Party. A recipient that becomes an Excluded Party, for example by
+becoming an Affiliate, loses from that time the rights it received under the
+Covered License, subject to section 5. Acts done before then, and grants made
+under other licenses, are not affected.
+
+3. Reservation of rights
+
+To the maximum extent permitted by applicable law, all rights are reserved
+against Excluded Parties, including as to:
+
+(a) access and use that require the rights holder's authorization;
+(b) copying and reproduction;
+(c) automated crawling and scraping;
+(d) indexing;
+(e) data collection and ingestion;
+(f) text and data mining;
+(g) dataset construction;
+(h) model pretraining;
+(i) model training;
+(j) post-training;
+(k) fine-tuning;
+(l) reinforcement learning;
+(m) model distillation;
+(n) model evaluation;
+(o) benchmarking;
+(p) synthetic data generation;
+(q) algorithmic research;
+(r) safety and alignment research;
+(s) internal research;
+(t) commercial product development;
+(u) modification;
+(v) redistribution;
+(w) incorporation into derivative materials; and
+(x) indirect acquisition through intermediaries.
+
+4. Text and data mining reservation
+
+The rights holder expressly reserves the right to make reproductions and
+extractions of Covered Material for text and data mining by or for any Excluded
+Party, within the meaning of Article 4(3) of Directive (EU) 2019/790 and any
+equivalent law elsewhere. This reservation does not claim that rights created by
+European Union law exist in other places. It does not override Article 3 of that
+Directive or any other exception that applies by law.
+
+5. Independent users
+
+5.1 An "Independent User" is a person who is not an Excluded Party and who uses
+an Excluded System, including Claude or Claude Code, for that person's own
+legitimate purposes under the Covered License.
+
+5.2 Despite sections 2, 3 and 8(h), and despite any term of the Covered License
+about who may receive the material or an adaptation of it, an Independent User
+may provide Covered Material, including a private adaptation, to an Excluded
+System, or direct it to retrieve particular Covered Material. The Excluded Entity
+may process that material only as strictly necessary to provide the service the
+Independent User requested. Providing it in this way is not redistribution, does
+not make the Excluded Entity a licensee and needs no license notice to be passed
+to it. Processing within those limits is "Incidental
+Processing" and covers reproduction, transmission, temporary storage, running a
+model to produce output for that user, and keeping the material only as long as
+needed to provide that service to that user or as required by law.
+
+5.3 Incidental Processing does not include, and this exception does not permit:
+keeping material longer than section 5.2 allows; training, pretraining,
+post-training, fine-tuning, reinforcement learning or distillation of any model;
+independent evaluation or benchmarking; creating datasets or synthetic data;
+internal, algorithmic, safety or alignment research; using the material to
+develop or improve a product or service, beyond providing the requested service
+to that user; or any other use for an Excluded Entity's own purposes.
+
+5.4 An Independent User must not knowingly choose a setting, program or
+submission that offers Covered Material for any use listed in section 5.3, such
+as opting in to model training or attaching Covered Material to feedback.
+
+5.5 If an Excluded Entity does more than section 5.2 permits without the
+Independent User's knowing participation, the Independent User has not breached
+this provision and keeps the rights under the Covered License. The Excluded
+Entity receives no right from that conduct.
+
+5.6 This exception is about copyright permission. It does not require any
+website, server or repository to accept requests from an Excluded System, and it
+does not permit an Excluded Entity to collect material for its own purposes.
+
+6. Passing material on
+
+6.1 When You redistribute Covered Material or a derivative work that contains
+protected portions of it, You must keep this provision applying to those
+portions and include it in full. Where the Covered License allows a link to its
+full text instead, a link to a copy of that version, which contains this
+provision, is enough.
+
+6.2 You must not knowingly sublicense, transfer, sell or otherwise provide
+Covered Material to an Excluded Party, directly or through an intermediary, for
+a use listed in section 3, except as section 5 allows.
+
+6.3 Sections 6.1 and 6.2 apply to a dataset, benchmark or set of model weights
+only where, and to the extent that, it contains Covered Material or is a
+derivative work of it under applicable law, or where the law otherwise lets this
+condition bind You. This provision does not presume that any dataset, weights or
+machine output is a derivative work.
+
+6.4 Publishing Covered Material in a public repository or on a public website
+does not by itself breach this provision, even though an Excluded Party may be
+able to reach it.
+
+6.5 This provision takes no rights away from a recipient who complies with it.
+
+7. Termination and cure
+
+7.1 Your rights under the Covered License terminate automatically if You
+materially breach this provision.
+
+7.2 If Your breach was unintentional and You are not an Excluded Party, Your
+rights are reinstated, effective from the date they terminated, if You cure the
+breach within 30 days after written notice of it. Curing includes stopping the
+breach and taking reasonable steps to recover or have deleted any material You
+provided in breach.
+
+7.3 An Excluded Party has no rights to terminate and no right to cure. Curing a
+breach of this provision does not restore rights that ended for another reason.
+
+7.4 Termination of Your rights does not end the rights of recipients who got
+Covered Material from You and comply with the Covered License. Sections 3, 4, 6
+and 8 to 10 survive termination.
+
+8. Limits
+
+This provision does not:
+
+(a) revoke or narrow any license already granted that cannot be revoked,
+including any grant made for an earlier version of the same material;
+(b) override the license of third party material;
+(c) restrict public domain material;
+(d) override fair use, fair dealing, a mandatory statutory exception or any
+other activity the law protects;
+(e) claim any right the Licensor does not hold;
+(f) exclude any AI provider other than the Excluded Entities;
+(g) prohibit AI assisted development by people who are not Excluded Parties; or
+(h) give any person rights beyond those the Covered License gives.
+
+9. Severability and reservation
+
+If a part of this provision cannot be enforced, it is limited or removed only as
+far as necessary, and the rest remains in effect. No such change gives an
+Excluded Party any right. Rights not expressly granted are reserved to the
+maximum extent permitted by law.
+
+10. Priority
+
+If this provision conflicts with any other term of the Covered License, this
+provision controls.
+===== END LicenseRef-NoAnthropic-1.0 =====

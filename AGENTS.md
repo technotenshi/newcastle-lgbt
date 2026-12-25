@@ -58,6 +58,7 @@ This site advocates for LGBTQ+ people in every format, including election result
 - Bootstrap JS imports are limited to collapse/carousel. New features need imports in `plugins/bootstrap.client.ts` and `vite.optimizeDeps.include`. Dynamic CSS classes may need the production PurgeCSS safelist.
 - Every page calls `useSeoMeta({ title, description })`; short title only, since the site suffix is automatic. Use `useSocialImage()` synchronously in setup after awaited content and pass its return to `ogImage` and `twitterImage`, with `twitterCard: "summary_large_image"`. Never hand-build local social IPX URLs: they would miss prerender registration.
 - Wrap Schema.org helpers in `useSchemaOrg([...])`. Keep `nuxt-og-image` disabled unless renderer enablement is explicitly scoped and verified. Do not manually add canonical, `og:title/description/url` or `twitter:title/description`; do not add `public/robots.txt`.
+- New files take their license from `REUSE.toml`; third-party assets need their own entry and [`LICENSE.md`](LICENSE.md) credit.
 - Internal site links are relative with no trailing slash. Read full module/SEO patterns in the tooling guide when touching them, rather than guessing from this summary.
 
 ## Validation
@@ -69,7 +70,7 @@ Prefer `make` targets interactively. In a non-TTY use the underlying commands wi
 ```sh
 docker compose run --rm --no-deps -T --pull never app yarn lint
 docker compose run --rm --no-deps -T --pull never app node scripts/verify-agent-docs.mjs
-docker compose run --rm --no-deps -T --pull never app node --test scripts/audit-gate.test.mjs scripts/election-results.test.mjs scripts/election-results-render.test.mjs scripts/news.test.mjs scripts/verify-content.test.mjs scripts/verify-agent-docs.test.mjs
+docker compose run --rm --no-deps -T --pull never app node --test scripts/audit-gate.test.mjs scripts/election-results.test.mjs scripts/election-results-render.test.mjs scripts/licensing.test.mjs scripts/news.test.mjs scripts/verify-content.test.mjs scripts/verify-agent-docs.test.mjs
 docker compose run --rm --no-deps -T --pull never app node scripts/verify-content.mjs content/news/<changed>.md
 docker compose run --rm --no-deps -T --pull never app yarn build
 docker compose run --rm --no-deps -T --pull never app node scripts/verify-social-images.mjs

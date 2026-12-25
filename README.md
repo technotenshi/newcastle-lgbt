@@ -162,4 +162,8 @@ A GitHub Actions workflow (`.github/workflows/yarn-nuxt.yml`) runs `yarn install
 - [`docs/agents/agent-configuration.md`](docs/agents/agent-configuration.md) — instruction loading, model routing, skill visibility and native file protections
 
 ## License
-This project is released under the MIT License. See [LICENSE](LICENSE) for details.
+This project uses different custom licenses for software, journalism, community resources and branding, and excludes Anthropic from all of them. It is not OSI open source. Versions published earlier under the MIT License remain available under it.
+
+- [LICENSE.md](LICENSE.md): which license applies where, third party exceptions, contributing and permissions
+- [AI-POLICY.md](AI-POLICY.md): AI and automated access
+- [TRADEMARKS.md](TRADEMARKS.md): name, icons and visual identity

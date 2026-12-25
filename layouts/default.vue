@@ -110,7 +110,11 @@
         <div class="media-container-row align-center mbr-white">
           <div class="col-12">
             <p class="mbr-text mb-0 mbr-fonts-style display-7">
-              © Copyright 2026 - All Rights Reserved
+              © 2026 Newcastle LGBTQ Voice. Some rights reserved.
+              <NuxtLink
+                to="/licensing"
+                class="text-white text-decoration-underline"
+              >Licensing and AI policy</NuxtLink>
             </p>
             <p class="mbr-text mb-0 mbr-fonts-style display-7">
               <a

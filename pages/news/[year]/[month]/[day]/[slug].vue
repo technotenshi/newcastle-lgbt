@@ -24,6 +24,13 @@
             </p>
 
             <ContentRenderer :value="articleData" />
+
+            <p class="article-license mbr-text mbr-fonts-style display-7">
+              © Newcastle LGBTQ Voice. You may republish its text unchanged, for noncommercial use, with credit,
+              the title, a link, the license notice, and the copyright and warranty notices. Anthropic is excluded.
+              Images, quotations and third-party material are not included.
+              <NuxtLink to="/licensing">Read the licensing terms</NuxtLink>.
+            </p>
           </div>
         </div>
       </div>
@@ -239,6 +246,13 @@ const hasCarousel = computed(() => carouselImages.value.length > 0);
   text-align: center;
   color: #6c757d;
   margin-bottom: 2rem;
+}
+
+.article-license {
+  border-top: 1px solid #e2e2e2;
+  color: #495057;
+  margin-top: 3rem;
+  padding-top: 1rem;
 }
 
 .news-article-section :deep(p) {
