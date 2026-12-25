@@ -16,6 +16,10 @@ export default defineNuxtConfig({
     externals: {
       inline: [fileURLToPath(new URL("./utils/", import.meta.url))],
     },
+    // Serve the license texts from the site itself, without a second copy.
+    publicAssets: [
+      { dir: fileURLToPath(new URL("./LICENSES/", import.meta.url)), baseURL: "/licenses" },
+    ],
     prerender: {
       crawlLinks: true,
       routes: ["/", "/feed.xml"],
@@ -39,6 +43,18 @@ export default defineNuxtConfig({
   },
   robots: {
     disallow: [],
+    // Anthropic only, per AI-POLICY.md. Cloudflare prepends its own managed
+    // rules to this file; check the served robots.txt after changing either.
+    groups: [
+      {
+        comment: [
+          "Anthropic automated access exclusion. See /licensing",
+          "Text and data mining rights are reserved against Anthropic (Directive (EU) 2019/790, Art. 4(3)).",
+        ],
+        userAgent: ["ClaudeBot", "Claude-SearchBot", "Claude-User", "Claude-Agent"],
+        disallow: ["/"],
+      },
+    ],
   },
   sitemap: {
     zeroRuntime: true,

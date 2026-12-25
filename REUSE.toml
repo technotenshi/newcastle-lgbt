@@ -1,0 +1,90 @@
+# Which license covers which path. LICENSE.md explains the categories.
+# Later tables win over earlier ones. A file not listed here carries no license
+# grant until it is added.
+version = 1
+SPDX-PackageName = "newcastle-lgbt"
+SPDX-PackageDownloadLocation = "https://github.com/technotenshi/newcastle-lgbt"
+
+# Software, configuration, prompts and software documentation
+[[annotations]]
+path = [
+  "app.vue", "components/**", "composables/**", "layouts/**", "pages/**",
+  "plugins/**", "server/**", "utils/**", "scripts/**", "content.config.ts",
+  "nuxt.config.ts", "eslint.config.mjs", "tsconfig.json", "package.json",
+  "yarn.lock", "Makefile", "Dockerfile", "docker-compose.yml", ".dockerignore",
+  ".gitignore", ".nvmrc", ".yarnrc.yml", "renovate.json", "wrangler.toml",
+  ".github/**", ".husky/**", ".agents/**", "AGENTS.md", "README.md", "docs/**",
+  "public/_headers", "AI-POLICY.md", "TRADEMARKS.md",
+  "NO-ANTHROPIC-EXCLUSION.txt",
+]
+SPDX-FileCopyrightText = "Copyright (c) 2024-2026 Newcastle LGBTQ Voice"
+SPDX-License-Identifier = "LicenseRef-HL3-NoAnthropic-1.0"
+
+# Journalism, investigations, commentary and research
+[[annotations]]
+path = ["content/news/**", "content/council/**", "docs/research/**"]
+SPDX-FileCopyrightText = "Copyright (c) 2024-2026 Newcastle LGBTQ Voice"
+SPDX-License-Identifier = "LicenseRef-Editorial-NoAnthropic-1.0"
+
+# Educational materials and community resources
+[[annotations]]
+path = [
+  "content/events/**", "content/features.json", "GLOSSARY.md",
+  "docs/content-authoring.md", "docs/editorial-checklist.md",
+  "docs/image-generation-guide.md",
+]
+SPDX-FileCopyrightText = "Copyright (c) 2024-2026 Newcastle LGBTQ Voice"
+SPDX-License-Identifier = "LicenseRef-Educational-NoAnthropic-1.0"
+
+# Branding
+[[annotations]]
+path = [
+  "public/favicon.ico", "public/favicon.svg", "public/icon-*.png",
+  "public/apple-touch-icon.png",
+]
+SPDX-FileCopyrightText = "Copyright (c) Newcastle LGBTQ Voice"
+SPDX-License-Identifier = "LicenseRef-AllRightsReserved"
+
+# No grant: images, and theme or font files whose terms are not established
+[[annotations]]
+path = [
+  "assets/images/**", "assets/web/**", "assets/socicon/**", "assets/theme/**",
+  "assets/dropdown/**", "assets/mobirise/**", "assets/smoothscroll/**",
+  "docs/lighthouse/**",
+]
+SPDX-FileCopyrightText = "Respective rights holders (not established)"
+SPDX-License-Identifier = "LicenseRef-NoGrant"
+
+# Third party, under its own license
+[[annotations]]
+path = "assets/bootstrap/**"
+SPDX-FileCopyrightText = ["Copyright 2011-2021 The Bootstrap Authors", "Copyright 2011-2021 Twitter, Inc."]
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "assets/ytplayer/**"
+SPDX-FileCopyrightText = "Copyright Feross Aboukhadijeh"
+SPDX-License-Identifier = "MIT"
+
+# Report code is Apache 2.0. The measurements of this site inside it are not.
+[[annotations]]
+path = "docs/lighthouse/home.report.html"
+precedence = "override"
+SPDX-FileCopyrightText = ["Copyright Google LLC", "Respective rights holders (not established)"]
+SPDX-License-Identifier = "Apache-2.0 AND LicenseRef-NoGrant"
+
+# Figures from election authorities. Facts, so no license is claimed.
+[[annotations]]
+path = "docs/research/*.csv"
+SPDX-FileCopyrightText = "Respective rights holders (not established)"
+SPDX-License-Identifier = "LicenseRef-NoGrant"
+
+[[annotations]]
+path = "assets/images/news/20261110-01-i638-lawsuit-filed.png"
+SPDX-FileCopyrightText = "Joe Mabel, cropped and resized"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "assets/images/news/20261110-01-i638-lawsuit-filed-header.png"
+SPDX-FileCopyrightText = "Foreign and Commonwealth Office, cropped and resized"
+SPDX-License-Identifier = "CC-BY-2.0"

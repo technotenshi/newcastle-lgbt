@@ -1152,3 +1152,20 @@ adds two footnotes for the update.
 The owner says no rule ties a kind of event to photography or illustration. The guides had required graphic design for
 social events, parties and workshops, and a review flagged three verified event photos for it. The authoring guide, image
 generation guide and both image skills now allow either style for events. Civic and political news keeps photography.
+
+## 2026-12-24 Multiple licenses with an Anthropic exclusion replace MIT
+
+The owner replaced the MIT License with custom licenses that exclude Anthropic: HL3 core with the Mass
+Surveillance module (HL3-SV) plus the exclusion for software, a no derivatives noncommercial license for journalism, and a share alike license for community resources.
+The map is `LICENSE.md` and `REUSE.toml`. The exclusion is repeated in each license so each stands alone, and
+`scripts/licensing.test.mjs` fails if the copies differ. Earlier MIT grants are not revoked. Images get no license
+grant because ownership or human authorship is not established per file. The copyright name is Newcastle LGBTQ Voice.
+
+`robots.txt` names only Anthropic. The owner chose to keep Cloudflare's wider "Training: Disallow" setting, which
+tells every AI trainer not to use the site and blocks training crawlers, and `AI-POLICY.md` says so. TDMRep and `noai`
+tags were not added because they cannot name one company. No `rel=license` header or tag was added, because it would
+claim a whole document, including images and quotations we do not license. Republication by a for-profit
+organization in its own channels counts as commercial, to match the owner's scenario table.
+
+The owner also approved, to be applied after merge: Cloudflare blocks for the Claude agents and a redirect from the
+production `pages.dev` address. The `use=reference` content signal stays.

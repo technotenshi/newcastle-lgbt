@@ -19,7 +19,7 @@ export default defineEventHandler(async (event) => {
     link: `${SITE_URL}/`,
     language: "en",
     feedLinks: { rss2: `${SITE_URL}/feed.xml` },
-    copyright: `© ${new Date().getFullYear()} Newcastle LGBTQ Voice`,
+    copyright: `© ${new Date().getFullYear()} Newcastle LGBTQ Voice. Licensing: ${SITE_URL}/licensing`,
   });
 
   for (const item of listFeedItems(rows, pacificToday(), FEED_LIMIT)) {
